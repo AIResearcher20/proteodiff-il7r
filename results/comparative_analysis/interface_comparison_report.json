@@ -1,0 +1,1474 @@
+{
+  "project": "ProteoDiff",
+  "target": "Human IL7Ralpha",
+  "uniprot_accession": "P16871",
+  "structures": {
+    "3DI3": {
+      "target_chain": "B",
+      "partner_chain": "A",
+      "partner_role": "IL-7 ligand"
+    },
+    "3UP1": {
+      "target_chain": "A",
+      "partner_chain": "B",
+      "partner_role": "Second IL7Ralpha chain"
+    }
+  },
+  "method": "Comparison of target-chain interface residues after mapping PDB residue numbers to UniProt positions.",
+  "cutoff_reports": [
+    {
+      "cutoff_angstrom": 4.0,
+      "3DI3": {
+        "pdb_id": "3DI3",
+        "target_chain": "B",
+        "partner_chain": "A",
+        "partner_role": "IL-7 ligand",
+        "cutoff_angstrom": 4.0,
+        "sequence_identity_percent": 99.48,
+        "mapped_residue_count": 13,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 31,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "SER",
+            "uniprot_position": 51,
+            "uniprot_amino_acid": "S",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 77,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 97,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 79,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 99,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 83,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 103,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "3UP1": {
+        "pdb_id": "3UP1",
+        "target_chain": "A",
+        "partner_chain": "B",
+        "partner_role": "Second IL7Ralpha chain",
+        "cutoff_angstrom": 4.0,
+        "sequence_identity_percent": 99.5,
+        "mapped_residue_count": 14,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 55,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 75,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 56,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ALA",
+            "uniprot_position": 76,
+            "uniprot_amino_acid": "A",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 59,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 79,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 60,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 80,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 84,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 104,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "comparison": {
+        "shared_residue_count": 9,
+        "3DI3_specific_count": 4,
+        "3UP1_specific_count": 5,
+        "union_residue_count": 18,
+        "jaccard_similarity": 0.5,
+        "shared_residues": [
+          {
+            "uniprot_position": 77,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 78,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 100,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 101,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 102,
+            "amino_acid": "I"
+          },
+          {
+            "uniprot_position": 158,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 159,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 212,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 213,
+            "amino_acid": "F"
+          }
+        ],
+        "3DI3_specific_residues": [
+          {
+            "uniprot_position": 51,
+            "amino_acid": "S"
+          },
+          {
+            "uniprot_position": 97,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 99,
+            "amino_acid": "F"
+          },
+          {
+            "uniprot_position": 103,
+            "amino_acid": "G"
+          }
+        ],
+        "3UP1_specific_residues": [
+          {
+            "uniprot_position": 75,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 76,
+            "amino_acid": "A"
+          },
+          {
+            "uniprot_position": 79,
+            "amino_acid": "E"
+          },
+          {
+            "uniprot_position": 80,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 104,
+            "amino_acid": "K"
+          }
+        ]
+      }
+    },
+    {
+      "cutoff_angstrom": 5.0,
+      "3DI3": {
+        "pdb_id": "3DI3",
+        "target_chain": "B",
+        "partner_chain": "A",
+        "partner_role": "IL-7 ligand",
+        "cutoff_angstrom": 5.0,
+        "sequence_identity_percent": 99.48,
+        "mapped_residue_count": 19,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 31,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "SER",
+            "uniprot_position": 51,
+            "uniprot_amino_acid": "S",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 33,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "HIS",
+            "uniprot_position": 53,
+            "uniprot_amino_acid": "H",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 59,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 79,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 77,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 97,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 78,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 98,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 79,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 99,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 83,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 103,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 102,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ASP",
+            "uniprot_position": 122,
+            "uniprot_amino_acid": "D",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 104,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "THR",
+            "uniprot_position": 124,
+            "uniprot_amino_acid": "T",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 191,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "HIS",
+            "uniprot_position": 211,
+            "uniprot_amino_acid": "H",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "3UP1": {
+        "pdb_id": "3UP1",
+        "target_chain": "A",
+        "partner_chain": "B",
+        "partner_role": "Second IL7Ralpha chain",
+        "cutoff_angstrom": 5.0,
+        "sequence_identity_percent": 99.5,
+        "mapped_residue_count": 17,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 55,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 75,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 56,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ALA",
+            "uniprot_position": 76,
+            "uniprot_amino_acid": "A",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 59,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 79,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 60,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 80,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 61,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 81,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 83,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 103,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 84,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 104,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 104,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "THR",
+            "uniprot_position": 124,
+            "uniprot_amino_acid": "T",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "comparison": {
+        "shared_residue_count": 12,
+        "3DI3_specific_count": 7,
+        "3UP1_specific_count": 5,
+        "union_residue_count": 24,
+        "jaccard_similarity": 0.5,
+        "shared_residues": [
+          {
+            "uniprot_position": 77,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 78,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 79,
+            "amino_acid": "E"
+          },
+          {
+            "uniprot_position": 100,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 101,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 102,
+            "amino_acid": "I"
+          },
+          {
+            "uniprot_position": 103,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 124,
+            "amino_acid": "T"
+          },
+          {
+            "uniprot_position": 158,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 159,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 212,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 213,
+            "amino_acid": "F"
+          }
+        ],
+        "3DI3_specific_residues": [
+          {
+            "uniprot_position": 51,
+            "amino_acid": "S"
+          },
+          {
+            "uniprot_position": 53,
+            "amino_acid": "H"
+          },
+          {
+            "uniprot_position": 97,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 98,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 99,
+            "amino_acid": "F"
+          },
+          {
+            "uniprot_position": 122,
+            "amino_acid": "D"
+          },
+          {
+            "uniprot_position": 211,
+            "amino_acid": "H"
+          }
+        ],
+        "3UP1_specific_residues": [
+          {
+            "uniprot_position": 75,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 76,
+            "amino_acid": "A"
+          },
+          {
+            "uniprot_position": 80,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 81,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 104,
+            "amino_acid": "K"
+          }
+        ]
+      }
+    },
+    {
+      "cutoff_angstrom": 8.0,
+      "3DI3": {
+        "pdb_id": "3DI3",
+        "target_chain": "B",
+        "partner_chain": "A",
+        "partner_role": "IL-7 ligand",
+        "cutoff_angstrom": 8.0,
+        "sequence_identity_percent": 99.48,
+        "mapped_residue_count": 32,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 26,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 46,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 27,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 47,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 29,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ASN",
+            "uniprot_position": 49,
+            "uniprot_amino_acid": "N",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 30,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 50,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 31,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "SER",
+            "uniprot_position": 51,
+            "uniprot_amino_acid": "S",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 32,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLN",
+            "uniprot_position": 52,
+            "uniprot_amino_acid": "Q",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 33,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "HIS",
+            "uniprot_position": 53,
+            "uniprot_amino_acid": "H",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 55,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 75,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 56,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ALA",
+            "uniprot_position": 76,
+            "uniprot_amino_acid": "A",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 59,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 79,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 60,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 80,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 76,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "THR",
+            "uniprot_position": 96,
+            "uniprot_amino_acid": "T",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 77,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 97,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 78,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 98,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 79,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 99,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 83,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 103,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 84,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 104,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 102,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ASP",
+            "uniprot_position": 122,
+            "uniprot_amino_acid": "D",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 104,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "THR",
+            "uniprot_position": 124,
+            "uniprot_amino_acid": "T",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 137,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 157,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 140,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 160,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 141,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 161,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 191,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "HIS",
+            "uniprot_position": 211,
+            "uniprot_amino_acid": "H",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "3UP1": {
+        "pdb_id": "3UP1",
+        "target_chain": "A",
+        "partner_chain": "B",
+        "partner_role": "Second IL7Ralpha chain",
+        "cutoff_angstrom": 8.0,
+        "sequence_identity_percent": 99.5,
+        "mapped_residue_count": 31,
+        "unmapped_residue_count": 0,
+        "mapped_residues": [
+          {
+            "pdb_residue_number": 26,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 46,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 27,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 47,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 54,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "CYS",
+            "uniprot_position": 74,
+            "uniprot_amino_acid": "C",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 55,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 75,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 56,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ALA",
+            "uniprot_position": 76,
+            "uniprot_amino_acid": "A",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 57,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 77,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 58,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 78,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 59,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLU",
+            "uniprot_position": 79,
+            "uniprot_amino_acid": "E",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 60,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 80,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 61,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 81,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 62,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "CYS",
+            "uniprot_position": 82,
+            "uniprot_amino_acid": "C",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 78,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 98,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 79,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 99,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 80,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 100,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 81,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LEU",
+            "uniprot_position": 101,
+            "uniprot_amino_acid": "L",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 82,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ILE",
+            "uniprot_position": 102,
+            "uniprot_amino_acid": "I",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 83,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLY",
+            "uniprot_position": 103,
+            "uniprot_amino_acid": "G",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 84,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 104,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 85,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "SER",
+            "uniprot_position": 105,
+            "uniprot_amino_acid": "S",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 86,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ASN",
+            "uniprot_position": 106,
+            "uniprot_amino_acid": "N",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 102,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "ASP",
+            "uniprot_position": 122,
+            "uniprot_amino_acid": "D",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 104,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "THR",
+            "uniprot_position": 124,
+            "uniprot_amino_acid": "T",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 136,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "GLN",
+            "uniprot_position": 156,
+            "uniprot_amino_acid": "Q",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 137,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 157,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 138,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 158,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 139,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 159,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 140,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "VAL",
+            "uniprot_position": 160,
+            "uniprot_amino_acid": "V",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 141,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "LYS",
+            "uniprot_position": 161,
+            "uniprot_amino_acid": "K",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 191,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "HIS",
+            "uniprot_position": 211,
+            "uniprot_amino_acid": "H",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 192,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "TYR",
+            "uniprot_position": 212,
+            "uniprot_amino_acid": "Y",
+            "identical": true
+          },
+          {
+            "pdb_residue_number": 193,
+            "pdb_insertion_code": "",
+            "pdb_amino_acid": "PHE",
+            "uniprot_position": 213,
+            "uniprot_amino_acid": "F",
+            "identical": true
+          }
+        ],
+        "unmapped_residues": []
+      },
+      "comparison": {
+        "shared_residue_count": 25,
+        "3DI3_specific_count": 7,
+        "3UP1_specific_count": 6,
+        "union_residue_count": 38,
+        "jaccard_similarity": 0.6579,
+        "shared_residues": [
+          {
+            "uniprot_position": 46,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 47,
+            "amino_acid": "E"
+          },
+          {
+            "uniprot_position": 75,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 76,
+            "amino_acid": "A"
+          },
+          {
+            "uniprot_position": 77,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 78,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 79,
+            "amino_acid": "E"
+          },
+          {
+            "uniprot_position": 80,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 98,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 99,
+            "amino_acid": "F"
+          },
+          {
+            "uniprot_position": 100,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 101,
+            "amino_acid": "L"
+          },
+          {
+            "uniprot_position": 102,
+            "amino_acid": "I"
+          },
+          {
+            "uniprot_position": 103,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 104,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 122,
+            "amino_acid": "D"
+          },
+          {
+            "uniprot_position": 124,
+            "amino_acid": "T"
+          },
+          {
+            "uniprot_position": 157,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 158,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 159,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 160,
+            "amino_acid": "V"
+          },
+          {
+            "uniprot_position": 161,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 211,
+            "amino_acid": "H"
+          },
+          {
+            "uniprot_position": 212,
+            "amino_acid": "Y"
+          },
+          {
+            "uniprot_position": 213,
+            "amino_acid": "F"
+          }
+        ],
+        "3DI3_specific_residues": [
+          {
+            "uniprot_position": 49,
+            "amino_acid": "N"
+          },
+          {
+            "uniprot_position": 50,
+            "amino_acid": "G"
+          },
+          {
+            "uniprot_position": 51,
+            "amino_acid": "S"
+          },
+          {
+            "uniprot_position": 52,
+            "amino_acid": "Q"
+          },
+          {
+            "uniprot_position": 53,
+            "amino_acid": "H"
+          },
+          {
+            "uniprot_position": 96,
+            "amino_acid": "T"
+          },
+          {
+            "uniprot_position": 97,
+            "amino_acid": "K"
+          }
+        ],
+        "3UP1_specific_residues": [
+          {
+            "uniprot_position": 74,
+            "amino_acid": "C"
+          },
+          {
+            "uniprot_position": 81,
+            "amino_acid": "K"
+          },
+          {
+            "uniprot_position": 82,
+            "amino_acid": "C"
+          },
+          {
+            "uniprot_position": 105,
+            "amino_acid": "S"
+          },
+          {
+            "uniprot_position": 106,
+            "amino_acid": "N"
+          },
+          {
+            "uniprot_position": 156,
+            "amino_acid": "Q"
+          }
+        ]
+      }
+    }
+  ]
+}
