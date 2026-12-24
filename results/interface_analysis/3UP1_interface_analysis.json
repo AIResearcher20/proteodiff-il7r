@@ -1,0 +1,3299 @@
+{
+  "pdb_id": "3UP1",
+  "analysis_type": "receptor_receptor_interface",
+  "target_chain": "A",
+  "partner_chain": "B",
+  "partner_role": "IL7Ralpha second chain",
+  "target_atom_count": 1639,
+  "partner_atom_count": 1588,
+  "cutoff_analysis": {
+    "4.0": {
+      "cutoff_angstrom": 4.0,
+      "residue_pair_count": 21,
+      "target_interface_residue_count": 14,
+      "partner_interface_residue_count": 10,
+      "target_interface_residues": [
+        {
+          "residue_number": 55,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 56,
+          "insertion_code": "",
+          "amino_acid": "ALA"
+        },
+        {
+          "residue_number": 57,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 58,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 59,
+          "insertion_code": "",
+          "amino_acid": "GLU"
+        },
+        {
+          "residue_number": 60,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 81,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 84,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        }
+      ],
+      "partner_interface_residues": [
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 83,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 102,
+          "insertion_code": "",
+          "amino_acid": "ASP"
+        },
+        {
+          "residue_number": 104,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 140,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        }
+      ],
+      "residue_pairs": [
+        {
+          "target": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.241
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 2.984
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.631
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 3.621
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 2.674
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.405
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.744
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.766
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.811
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.521
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 3.718
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 3.802
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.915
+        },
+        {
+          "target": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.739
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.836
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.531
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.923
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 3.441
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.622
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 3.906
+        },
+        {
+          "target": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.81
+        }
+      ]
+    },
+    "5.0": {
+      "cutoff_angstrom": 5.0,
+      "residue_pair_count": 35,
+      "target_interface_residue_count": 17,
+      "partner_interface_residue_count": 14,
+      "target_interface_residues": [
+        {
+          "residue_number": 55,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 56,
+          "insertion_code": "",
+          "amino_acid": "ALA"
+        },
+        {
+          "residue_number": 57,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 58,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 59,
+          "insertion_code": "",
+          "amino_acid": "GLU"
+        },
+        {
+          "residue_number": 60,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 61,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 81,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 83,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 84,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 104,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        }
+      ],
+      "partner_interface_residues": [
+        {
+          "residue_number": 58,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 81,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 83,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 84,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 102,
+          "insertion_code": "",
+          "amino_acid": "ASP"
+        },
+        {
+          "residue_number": 104,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 137,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 140,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        }
+      ],
+      "residue_pairs": [
+        {
+          "target": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.241
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 2.984
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.631
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.781
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.457
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.471
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 3.621
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.751
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.895
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.534
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 2.674
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.405
+        },
+        {
+          "target": {
+            "residue_number": 61,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.301
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.744
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.766
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 4.038
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 4.151
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.811
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.521
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 3.718
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 3.802
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.915
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 4.209
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.178
+        },
+        {
+          "target": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.739
+        },
+        {
+          "target": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 4.514
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.836
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.721
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.531
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.923
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 3.441
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.379
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.622
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 3.906
+        },
+        {
+          "target": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.81
+        }
+      ]
+    },
+    "8.0": {
+      "cutoff_angstrom": 8.0,
+      "residue_pair_count": 148,
+      "target_interface_residue_count": 31,
+      "partner_interface_residue_count": 34,
+      "target_interface_residues": [
+        {
+          "residue_number": 26,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 27,
+          "insertion_code": "",
+          "amino_acid": "GLU"
+        },
+        {
+          "residue_number": 54,
+          "insertion_code": "",
+          "amino_acid": "CYS"
+        },
+        {
+          "residue_number": 55,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 56,
+          "insertion_code": "",
+          "amino_acid": "ALA"
+        },
+        {
+          "residue_number": 57,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 58,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 59,
+          "insertion_code": "",
+          "amino_acid": "GLU"
+        },
+        {
+          "residue_number": 60,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 61,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 62,
+          "insertion_code": "",
+          "amino_acid": "CYS"
+        },
+        {
+          "residue_number": 78,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 79,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        },
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 81,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 83,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 84,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 85,
+          "insertion_code": "",
+          "amino_acid": "SER"
+        },
+        {
+          "residue_number": 86,
+          "insertion_code": "",
+          "amino_acid": "ASN"
+        },
+        {
+          "residue_number": 102,
+          "insertion_code": "",
+          "amino_acid": "ASP"
+        },
+        {
+          "residue_number": 104,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 136,
+          "insertion_code": "",
+          "amino_acid": "GLN"
+        },
+        {
+          "residue_number": 137,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 140,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 141,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 191,
+          "insertion_code": "",
+          "amino_acid": "HIS"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        }
+      ],
+      "partner_interface_residues": [
+        {
+          "residue_number": 26,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 55,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 56,
+          "insertion_code": "",
+          "amino_acid": "ALA"
+        },
+        {
+          "residue_number": 57,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 58,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 59,
+          "insertion_code": "",
+          "amino_acid": "GLU"
+        },
+        {
+          "residue_number": 60,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 77,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 79,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        },
+        {
+          "residue_number": 80,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 81,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 82,
+          "insertion_code": "",
+          "amino_acid": "ILE"
+        },
+        {
+          "residue_number": 83,
+          "insertion_code": "",
+          "amino_acid": "GLY"
+        },
+        {
+          "residue_number": 84,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 85,
+          "insertion_code": "",
+          "amino_acid": "SER"
+        },
+        {
+          "residue_number": 100,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 102,
+          "insertion_code": "",
+          "amino_acid": "ASP"
+        },
+        {
+          "residue_number": 103,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 104,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 105,
+          "insertion_code": "",
+          "amino_acid": "THR"
+        },
+        {
+          "residue_number": 107,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 134,
+          "insertion_code": "",
+          "amino_acid": "HIS"
+        },
+        {
+          "residue_number": 135,
+          "insertion_code": "",
+          "amino_acid": "LEU"
+        },
+        {
+          "residue_number": 136,
+          "insertion_code": "",
+          "amino_acid": "GLN"
+        },
+        {
+          "residue_number": 137,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 138,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 139,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 140,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 141,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        },
+        {
+          "residue_number": 142,
+          "insertion_code": "",
+          "amino_acid": "VAL"
+        },
+        {
+          "residue_number": 191,
+          "insertion_code": "",
+          "amino_acid": "HIS"
+        },
+        {
+          "residue_number": 192,
+          "insertion_code": "",
+          "amino_acid": "TYR"
+        },
+        {
+          "residue_number": 193,
+          "insertion_code": "",
+          "amino_acid": "PHE"
+        },
+        {
+          "residue_number": 194,
+          "insertion_code": "",
+          "amino_acid": "LYS"
+        }
+      ],
+      "residue_pairs": [
+        {
+          "target": {
+            "residue_number": 26,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 6.626
+        },
+        {
+          "target": {
+            "residue_number": 27,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.953
+        },
+        {
+          "target": {
+            "residue_number": 54,
+            "insertion_code": "",
+            "amino_acid": "CYS"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 5.467
+        },
+        {
+          "target": {
+            "residue_number": 54,
+            "insertion_code": "",
+            "amino_acid": "CYS"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.73
+        },
+        {
+          "target": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 5.299
+        },
+        {
+          "target": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.241
+        },
+        {
+          "target": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.399
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 5.693
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 7.262
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 2.984
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.037
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 142,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 7.008
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.648
+        },
+        {
+          "target": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 7.999
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.24
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 5.318
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.631
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 142,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.592
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.781
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.457
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.172
+        },
+        {
+          "target": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 7.971
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.975
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 5.254
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.471
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.149
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 3.621
+        },
+        {
+          "target": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 135,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.936
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.751
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.687
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 136,
+            "insertion_code": "",
+            "amino_acid": "GLN"
+          },
+          "minimum_distance_angstrom": 7.997
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.895
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.534
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 2.674
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 135,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.353
+        },
+        {
+          "target": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "partner": {
+            "residue_number": 134,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 7.726
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 3.405
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.091
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.13
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 5.086
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.835
+        },
+        {
+          "target": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.55
+        },
+        {
+          "target": {
+            "residue_number": 61,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.292
+        },
+        {
+          "target": {
+            "residue_number": 61,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.301
+        },
+        {
+          "target": {
+            "residue_number": 61,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.722
+        },
+        {
+          "target": {
+            "residue_number": 61,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 6.844
+        },
+        {
+          "target": {
+            "residue_number": 62,
+            "insertion_code": "",
+            "amino_acid": "CYS"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.824
+        },
+        {
+          "target": {
+            "residue_number": 78,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 7.896
+        },
+        {
+          "target": {
+            "residue_number": 78,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.549
+        },
+        {
+          "target": {
+            "residue_number": 79,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.344
+        },
+        {
+          "target": {
+            "residue_number": 79,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.073
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.744
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.766
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 4.038
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 4.151
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.557
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 7.696
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.5
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.534
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 142,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 5.008
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.957
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 5.94
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 135,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.964
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 26,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.824
+        },
+        {
+          "target": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.589
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 7.241
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.811
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 5.656
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 7.078
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 6.555
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 7.382
+        },
+        {
+          "target": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.88
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.521
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 3.718
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 3.802
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.915
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 4.209
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 6.197
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 6.437
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 142,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 7.61
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 194,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 6.455
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 6.086
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 7.179
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 26,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.474
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.877
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 105,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 6.953
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 107,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 7.778
+        },
+        {
+          "target": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "partner": {
+            "residue_number": 103,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.646
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 4.178
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 6.576
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 6.143
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 6.796
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 7.76
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.733
+        },
+        {
+          "target": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "partner": {
+            "residue_number": 194,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.762
+        },
+        {
+          "target": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 3.739
+        },
+        {
+          "target": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "minimum_distance_angstrom": 7.532
+        },
+        {
+          "target": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.666
+        },
+        {
+          "target": {
+            "residue_number": 85,
+            "insertion_code": "",
+            "amino_acid": "SER"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 5.714
+        },
+        {
+          "target": {
+            "residue_number": 86,
+            "insertion_code": "",
+            "amino_acid": "ASN"
+          },
+          "partner": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "minimum_distance_angstrom": 6.808
+        },
+        {
+          "target": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.568
+        },
+        {
+          "target": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 4.514
+        },
+        {
+          "target": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 7.311
+        },
+        {
+          "target": {
+            "residue_number": 136,
+            "insertion_code": "",
+            "amino_acid": "GLN"
+          },
+          "partner": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "minimum_distance_angstrom": 6.611
+        },
+        {
+          "target": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "minimum_distance_angstrom": 6.53
+        },
+        {
+          "target": {
+            "residue_number": 137,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.437
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.836
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "minimum_distance_angstrom": 6.602
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 4.721
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.659
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.016
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "minimum_distance_angstrom": 7.998
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 79,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 7.055
+        },
+        {
+          "target": {
+            "residue_number": 138,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 77,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.804
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.531
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 3.923
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 7.408
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.342
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 7.198
+        },
+        {
+          "target": {
+            "residue_number": 139,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 79,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "minimum_distance_angstrom": 7.328
+        },
+        {
+          "target": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.827
+        },
+        {
+          "target": {
+            "residue_number": 140,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.114
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 5.968
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 59,
+            "insertion_code": "",
+            "amino_acid": "GLU"
+          },
+          "minimum_distance_angstrom": 5.518
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 57,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 5.241
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 58,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.615
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "minimum_distance_angstrom": 7.559
+        },
+        {
+          "target": {
+            "residue_number": 141,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "partner": {
+            "residue_number": 60,
+            "insertion_code": "",
+            "amino_acid": "VAL"
+          },
+          "minimum_distance_angstrom": 6.801
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 6.639
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 7.227
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 100,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 5.904
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 5.866
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "minimum_distance_angstrom": 6.076
+        },
+        {
+          "target": {
+            "residue_number": 191,
+            "insertion_code": "",
+            "amino_acid": "HIS"
+          },
+          "partner": {
+            "residue_number": 55,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 6.799
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 100,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 7.912
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 3.441
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 84,
+            "insertion_code": "",
+            "amino_acid": "LYS"
+          },
+          "minimum_distance_angstrom": 4.379
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.622
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 102,
+            "insertion_code": "",
+            "amino_acid": "ASP"
+          },
+          "minimum_distance_angstrom": 3.906
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 7.042
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 56,
+            "insertion_code": "",
+            "amino_acid": "ALA"
+          },
+          "minimum_distance_angstrom": 7.526
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 85,
+            "insertion_code": "",
+            "amino_acid": "SER"
+          },
+          "minimum_distance_angstrom": 7.969
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 81,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 6.039
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 104,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 6.299
+        },
+        {
+          "target": {
+            "residue_number": 192,
+            "insertion_code": "",
+            "amino_acid": "TYR"
+          },
+          "partner": {
+            "residue_number": 105,
+            "insertion_code": "",
+            "amino_acid": "THR"
+          },
+          "minimum_distance_angstrom": 7.661
+        },
+        {
+          "target": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 83,
+            "insertion_code": "",
+            "amino_acid": "GLY"
+          },
+          "minimum_distance_angstrom": 6.195
+        },
+        {
+          "target": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 82,
+            "insertion_code": "",
+            "amino_acid": "ILE"
+          },
+          "minimum_distance_angstrom": 3.81
+        },
+        {
+          "target": {
+            "residue_number": 193,
+            "insertion_code": "",
+            "amino_acid": "PHE"
+          },
+          "partner": {
+            "residue_number": 80,
+            "insertion_code": "",
+            "amino_acid": "LEU"
+          },
+          "minimum_distance_angstrom": 5.739
+        }
+      ]
+    }
+  }
+}
