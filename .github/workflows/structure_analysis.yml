@@ -11,6 +11,13 @@ on:
       - "configs/**"
       - ".github/workflows/structure_analysis.yml"
 
+permissions:
+  contents: write
+
+concurrency:
+  group: proteodiff-structure-analysis-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   analyze:
     runs-on: ubuntu-latest
@@ -45,6 +52,10 @@ jobs:
         run: |
           python src/analyze_sequence.py
 
+      - name: Analyze protein-protein interfaces
+        run: |
+          python src/analyze_interfaces.py
+
       - name: Upload analysis results
         uses: actions/upload-artifact@v4
         with:
@@ -52,6 +63,21 @@ jobs:
           path: |
             results/target_analysis/
             results/sequence_analysis/
+            results/interface_analysis/
             data/reference/
           if-no-files-found: error
           retention-days: 30
+
+      - name: Commit analysis results to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add results/ data/reference/
+
+          if git diff --cached --quiet; then
+            echo "No new analysis results to commit."
+          else
+            git commit -m "Add ProteoDiff structural analysis results"
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
