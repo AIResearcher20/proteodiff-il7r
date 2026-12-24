@@ -9,6 +9,7 @@ on:
     paths:
       - "src/**"
       - "configs/**"
+      - "requirements.txt"
       - ".github/workflows/structure_analysis.yml"
 
 permissions:
@@ -56,14 +57,19 @@ jobs:
         run: |
           python src/analyze_interfaces.py
 
+      - name: Compare structural interfaces
+        run: |
+          python src/compare_interfaces.py
+
       - name: Upload analysis results
         uses: actions/upload-artifact@v4
         with:
-          name: proteodiff-target-analysis
+          name: proteodiff-complete-structural-analysis
           path: |
             results/target_analysis/
             results/sequence_analysis/
             results/interface_analysis/
+            results/comparative_analysis/
             data/reference/
           if-no-files-found: error
           retention-days: 30
@@ -78,6 +84,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No new analysis results to commit."
           else
-            git commit -m "Add ProteoDiff structural analysis results"
+            git commit -m "Update ProteoDiff structural analysis results"
             git push origin HEAD:${GITHUB_REF_NAME}
           fi
