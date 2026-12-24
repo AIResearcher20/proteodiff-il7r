@@ -1,0 +1,29 @@
+{
+  "project": "ProteoDiff",
+  "target": {
+    "name": "Human IL-7 Receptor Alpha",
+    "gene": "IL7R",
+    "uniprot": "P16871",
+    "organism": "Homo sapiens"
+  },
+  "structures": [
+    {
+      "pdb_id": "3DI3",
+      "chain_id": "B",
+      "role": "ligand_bound_reference"
+    },
+    {
+      "pdb_id": "3UP1",
+      "chain_id": "A",
+      "role": "unliganded_reference"
+    }
+  ],
+  "design": {
+    "model": "RFdiffusion",
+    "sequence_model": "ProteinMPNN",
+    "comparison_groups": [
+      "epitope_A",
+      "epitope_B"
+    ]
+  }
+}
