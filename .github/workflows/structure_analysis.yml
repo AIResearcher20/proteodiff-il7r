@@ -1,3 +1,4 @@
+
 name: ProteoDiff Structure Analysis
 
 on:
@@ -57,11 +58,27 @@ jobs:
         run: |
           python src/analyze_interfaces.py
 
+      - name: Analyze solvent accessibility and glycan context
+        run: |
+          python src/analyze_sasa.py
+
       - name: Compare structural interfaces
         run: |
           python src/compare_interfaces.py
 
-      - name: Upload analysis results
+      - name: Analyze glycan links and spatial distances
+        run: |
+          python src/analyze_glycan_links.py
+
+      - name: Compile source files
+        run: |
+          python -m compileall -q src
+
+      - name: Run tests
+        run: |
+          pytest -v
+
+      - name: Upload complete analysis results
         uses: actions/upload-artifact@v4
         with:
           name: proteodiff-complete-structural-analysis
@@ -70,6 +87,8 @@ jobs:
             results/sequence_analysis/
             results/interface_analysis/
             results/comparative_analysis/
+            results/sasa_analysis/
+            results/glycan_analysis/
             data/reference/
           if-no-files-found: error
           retention-days: 30
