@@ -3,15 +3,19 @@
 """
 ProteoDiff - Structural Connection Extraction
 
-Extracts all _struct_conn records from mmCIF files and generates:
-1. Complete structural connection table.
-2. Glycan-related connection table.
-3. ASN-NAG connection screening table.
+Extracts deposited _struct_conn records from configured mmCIF files.
+
+Outputs:
+1. Complete structural connection records.
+2. Connections involving recognized carbohydrate components.
+3. Connections between ASN and recognized carbohydrate components.
+4. A data-derived connection summary.
 
 Important:
-- _struct_conn records describe deposited structural connections.
-- Spatial proximity alone is not a covalent connection.
-- Absence of a record does not prove biological absence of glycosylation.
+- These records describe connections deposited in the mmCIF file.
+- A spatially close atom pair is not automatically a covalent bond.
+- Absence of a deposited connection does not prove biological
+  absence of glycosylation.
 """
 
 from __future__ import annotations
@@ -35,14 +39,6 @@ GLYCAN_NAMES = {
     "BMA", "GAL", "GLC", "NDG",
 }
 
-AMINO_ACIDS = {
-    "ALA", "ARG", "ASN", "ASP", "CYS",
-    "GLN", "GLU", "GLY", "HIS", "ILE",
-    "LEU", "LYS", "MET", "PHE", "PRO",
-    "SER", "THR", "TRP", "TYR", "VAL",
-    "MSE",
-}
-
 FIELDS = [
     "id",
     "conn_type_id",
@@ -53,20 +49,28 @@ FIELDS = [
     "ptnr1_label_comp_id",
     "ptnr1_label_seq_id",
     "ptnr1_label_atom_id",
+    "ptnr1_label_alt_id",
+    "ptnr1_label_ins_code",
     "ptnr1_auth_asym_id",
     "ptnr1_auth_comp_id",
     "ptnr1_auth_seq_id",
     "ptnr1_auth_atom_id",
+    "ptnr1_auth_alt_id",
+    "ptnr1_auth_ins_code",
     "ptnr1_symmetry",
 
     "ptnr2_label_asym_id",
     "ptnr2_label_comp_id",
     "ptnr2_label_seq_id",
     "ptnr2_label_atom_id",
+    "ptnr2_label_alt_id",
+    "ptnr2_label_ins_code",
     "ptnr2_auth_asym_id",
     "ptnr2_auth_comp_id",
     "ptnr2_auth_seq_id",
     "ptnr2_auth_atom_id",
+    "ptnr2_auth_alt_id",
+    "ptnr2_auth_ins_code",
     "ptnr2_symmetry",
 ]
 
@@ -79,7 +83,10 @@ logger = logging.getLogger("proteodiff.connections")
 
 
 def load_config() -> dict[str, Any]:
-    with CONFIG_FILE.open("r", encoding="utf-8") as handle:
+    with CONFIG_FILE.open(
+        "r",
+        encoding="utf-8",
+    ) as handle:
         return json.load(handle)
 
 
@@ -93,7 +100,25 @@ def normalize_column(value: Any) -> list[Any]:
     return [value]
 
 
-def extract_connections(cif_path: Path) -> list[dict[str, Any]]:
+def normalize_component(value: Any) -> str:
+    """
+    Normalize mmCIF component identifiers.
+    """
+
+    if value is None:
+        return ""
+
+    normalized = str(value).strip().upper()
+
+    if normalized in {"", ".", "?"}:
+        return ""
+
+    return normalized
+
+
+def extract_connections(
+    cif_path: Path,
+) -> list[dict[str, Any]]:
 
     cif = MMCIF2Dict(str(cif_path))
 
@@ -101,7 +126,10 @@ def extract_connections(cif_path: Path) -> list[dict[str, Any]]:
 
     for field in FIELDS:
         key = f"_struct_conn.{field}"
-        columns[field] = normalize_column(cif.get(key, []))
+
+        columns[field] = normalize_column(
+            cif.get(key, [])
+        )
 
     record_count = max(
         (len(values) for values in columns.values()),
@@ -115,6 +143,7 @@ def extract_connections(cif_path: Path) -> list[dict[str, Any]]:
         record = {}
 
         for field, values in columns.items():
+
             record[field] = (
                 values[index]
                 if index < len(values)
@@ -126,20 +155,79 @@ def extract_connections(cif_path: Path) -> list[dict[str, Any]]:
     return records
 
 
-def is_glycan_component(value: Any) -> bool:
-    return str(value).strip().upper() in GLYCAN_NAMES
+def get_component_ids(
+    record: dict[str, Any],
+    partner: int,
+) -> set[str]:
+    """
+    Collect component identifiers from both label and auth fields.
+    """
+
+    values = {
+        record.get(f"ptnr{partner}_label_comp_id"),
+        record.get(f"ptnr{partner}_auth_comp_id"),
+    }
+
+    return {
+        normalize_component(value)
+        for value in values
+        if normalize_component(value)
+    }
 
 
-def is_asn_component(value: Any) -> bool:
-    return str(value).strip().upper() == "ASN"
+def is_glycan_component(
+    record: dict[str, Any],
+    partner: int,
+) -> bool:
+
+    return bool(
+        get_component_ids(record, partner)
+        & GLYCAN_NAMES
+    )
+
+
+def is_asn_component(
+    record: dict[str, Any],
+    partner: int,
+) -> bool:
+
+    return "ASN" in get_component_ids(
+        record,
+        partner,
+    )
+
+
+def is_glycan_related(
+    record: dict[str, Any],
+) -> bool:
+
+    return (
+        is_glycan_component(record, 1)
+        or is_glycan_component(record, 2)
+    )
+
+
+def is_asn_glycan_connection(
+    record: dict[str, Any],
+) -> bool:
+
+    return (
+        (
+            is_asn_component(record, 1)
+            and is_glycan_component(record, 2)
+        )
+        or
+        (
+            is_glycan_component(record, 1)
+            and is_asn_component(record, 2)
+        )
+    )
 
 
 def write_csv(
     path: Path,
     records: list[dict[str, Any]],
 ) -> None:
-
-    fieldnames = FIELDS
 
     with path.open(
         "w",
@@ -149,7 +237,7 @@ def write_csv(
 
         writer = csv.DictWriter(
             handle,
-            fieldnames=fieldnames,
+            fieldnames=FIELDS,
             extrasaction="ignore",
         )
 
@@ -157,103 +245,160 @@ def write_csv(
         writer.writerows(records)
 
 
+def build_summary(
+    pdb_id: str,
+    records: list[dict[str, Any]],
+    glycan_records: list[dict[str, Any]],
+    asn_glycan_records: list[dict[str, Any]],
+) -> dict[str, Any]:
+
+    connection_types = {}
+
+    for record in records:
+
+        connection_type = normalize_component(
+            record.get("conn_type_id")
+        )
+
+        if not connection_type:
+            connection_type = "UNSPECIFIED"
+
+        connection_types[connection_type] = (
+            connection_types.get(connection_type, 0) + 1
+        )
+
+    return {
+        "pdb_id": pdb_id,
+        "total_struct_conn_records": len(records),
+        "glycan_related_connection_records": len(
+            glycan_records
+        ),
+        "asn_glycan_connection_records": len(
+            asn_glycan_records
+        ),
+        "connection_type_counts": connection_types,
+        "interpretation": (
+            "Counts are derived from deposited _struct_conn "
+            "records. Component matching uses both label and "
+            "auth component identifiers. These records should "
+            "be interpreted alongside atom-level geometry and "
+            "chemical component definitions."
+        ),
+    }
+
+
+def process_structure(
+    structure_config: dict[str, Any],
+) -> None:
+
+    pdb_id = structure_config["pdb_id"].upper()
+
+    cif_path = INPUT_DIR / f"{pdb_id}.cif"
+
+    if not cif_path.exists():
+        raise FileNotFoundError(
+            f"Missing mmCIF file: {cif_path}"
+        )
+
+    logger.info(
+        "Extracting structural connections from %s",
+        pdb_id,
+    )
+
+    records = extract_connections(cif_path)
+
+    glycan_records = [
+        record
+        for record in records
+        if is_glycan_related(record)
+    ]
+
+    asn_glycan_records = [
+        record
+        for record in records
+        if is_asn_glycan_connection(record)
+    ]
+
+    prefix = OUTPUT_DIR / pdb_id
+
+    output_files = {
+        "all": Path(
+            f"{prefix}_all_struct_conn_records.csv"
+        ),
+        "glycan": Path(
+            f"{prefix}_glycan_struct_conn.csv"
+        ),
+        "asn_glycan": Path(
+            f"{prefix}_asn_glycan_connections.csv"
+        ),
+        "summary": Path(
+            f"{prefix}_struct_conn_summary.json"
+        ),
+    }
+
+    write_csv(
+        output_files["all"],
+        records,
+    )
+
+    write_csv(
+        output_files["glycan"],
+        glycan_records,
+    )
+
+    write_csv(
+        output_files["asn_glycan"],
+        asn_glycan_records,
+    )
+
+    summary = build_summary(
+        pdb_id,
+        records,
+        glycan_records,
+        asn_glycan_records,
+    )
+
+    with output_files["summary"].open(
+        "w",
+        encoding="utf-8",
+    ) as handle:
+
+        json.dump(
+            summary,
+            handle,
+            indent=2,
+            ensure_ascii=False,
+        )
+
+    logger.info(
+        "%s: %d total, %d glycan-related, %d ASN-glycan",
+        pdb_id,
+        len(records),
+        len(glycan_records),
+        len(asn_glycan_records),
+    )
+
+    for path in output_files.values():
+        logger.info("Saved %s", path)
+
+
 def main() -> None:
 
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    OUTPUT_DIR.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
 
     config = load_config()
+    structures = config.get("structures", [])
 
-    for structure_config in config.get("structures", []):
-
-        pdb_id = structure_config["pdb_id"]
-        cif_path = INPUT_DIR / f"{pdb_id}.cif"
-
-        if not cif_path.exists():
-            raise FileNotFoundError(
-                f"Missing mmCIF file: {cif_path}"
-            )
-
-        logger.info("Extracting connections from %s", pdb_id)
-
-        records = extract_connections(cif_path)
-
-        glycan_connections = []
-        asn_nag_connections = []
-
-        for record in records:
-
-            comp1 = record.get("ptnr1_auth_comp_id")
-            comp2 = record.get("ptnr2_auth_comp_id")
-
-            glycan1 = is_glycan_component(comp1)
-            glycan2 = is_glycan_component(comp2)
-
-            if glycan1 or glycan2:
-                glycan_connections.append(record)
-
-            asn_nag_pair = (
-                (is_asn_component(comp1) and is_glycan_component(comp2))
-                or
-                (is_glycan_component(comp1) and is_asn_component(comp2))
-            )
-
-            if asn_nag_pair:
-                asn_nag_connections.append(record)
-
-        prefix = OUTPUT_DIR / pdb_id
-
-        all_path = Path(f"{prefix}_all_struct_conn_records.csv")
-        glycan_path = Path(f"{prefix}_glycan_struct_conn.csv")
-        asn_nag_path = Path(f"{prefix}_asn_glycan_connections.csv")
-
-        write_csv(all_path, records)
-        write_csv(glycan_path, glycan_connections)
-        write_csv(asn_nag_path, asn_nag_connections)
-
-        summary = {
-            "pdb_id": pdb_id,
-            "total_struct_conn_records": len(records),
-            "glycan_related_connection_records": len(
-                glycan_connections
-            ),
-            "asn_glycan_connection_records": len(
-                asn_nag_connections
-            ),
-            "interpretation": (
-                "These are deposited mmCIF connection records. "
-                "They should be interpreted alongside atom-level "
-                "geometry and chemical component information."
-            ),
-        }
-
-        summary_path = Path(
-            f"{prefix}_struct_conn_summary.json"
+    if not structures:
+        raise ValueError(
+            "No structures defined in configs/targets.json"
         )
 
-        with summary_path.open(
-            "w",
-            encoding="utf-8",
-        ) as handle:
-
-            json.dump(
-                summary,
-                handle,
-                indent=2,
-                ensure_ascii=False,
-            )
-
-        logger.info(
-            "%s: %d total, %d glycan-related, %d ASN-glycan",
-            pdb_id,
-            len(records),
-            len(glycan_connections),
-            len(asn_nag_connections),
-        )
-
-        logger.info("Saved %s", all_path)
-        logger.info("Saved %s", glycan_path)
-        logger.info("Saved %s", asn_nag_path)
-        logger.info("Saved %s", summary_path)
+    for structure_config in structures:
+        process_structure(structure_config)
 
 
 if __name__ == "__main__":
