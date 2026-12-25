@@ -1,0 +1,338 @@
+
+#!/usr/bin/env python3
+"""
+ProteoDiff - Glycan Analysis
+
+Identifies recognized carbohydrate residues in configured mmCIF structures
+and calculates minimum heavy-atom distances from glycans to target-chain
+protein residues.
+
+Input:
+    configs/targets.json
+    data/input/{PDB_ID}.cif
+
+Output:
+    results/glycan_analysis/{PDB_ID}_glycan_analysis.json
+    results/glycan_analysis/{PDB_ID}_glycan_inventory.csv
+
+Important:
+    Spatial proximity does not establish covalent glycosylation.
+    Covalent connections are analyzed separately using _struct_conn.
+"""
+
+from __future__ import annotations
+
+import csv
+import json
+import logging
+from pathlib import Path
+from typing import Any
+
+import gemmi
+import numpy as np
+
+
+ROOT = Path(__file__).resolve().parents[1]
+CONFIG_FILE = ROOT / "configs" / "targets.json"
+INPUT_DIR = ROOT / "data" / "input"
+OUTPUT_DIR = ROOT / "results" / "glycan_analysis"
+
+GLYCAN_NAMES = {
+    "NAG", "NGA", "FUC", "MAN",
+    "BMA", "GAL", "GLC", "NDG",
+}
+
+AMINO_ACIDS = {
+    "ALA", "ARG", "ASN", "ASP", "CYS",
+    "GLN", "GLU", "GLY", "HIS", "ILE",
+    "LEU", "LYS", "MET", "PHE", "PRO",
+    "SER", "THR", "TRP", "TYR", "VAL",
+    "MSE",
+}
+
+HYDROGEN_ELEMENTS = {"H", "D"}
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s: %(message)s",
+)
+logger = logging.getLogger("proteodiff.glycans")
+
+
+def load_config() -> dict[str, Any]:
+    with CONFIG_FILE.open("r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def get_heavy_atoms(residue: gemmi.Residue) -> list[gemmi.Atom]:
+    return [
+        atom
+        for atom in residue
+        if atom.element.name.upper() not in HYDROGEN_ELEMENTS
+    ]
+
+
+def atom_coordinates(atoms: list[gemmi.Atom]) -> np.ndarray:
+    return np.asarray(
+        [
+            [atom.pos.x, atom.pos.y, atom.pos.z]
+            for atom in atoms
+        ],
+        dtype=float,
+    )
+
+
+def residue_identifier(residue: gemmi.Residue) -> dict[str, Any]:
+    return {
+        "residue_name": residue.name.strip(),
+        "pdb_residue_number": residue.seqid.num,
+        "insertion_code": str(residue.seqid.icode).strip(),
+    }
+
+
+def minimum_distance(
+    atoms_a: list[gemmi.Atom],
+    atoms_b: list[gemmi.Atom],
+) -> float | None:
+    if not atoms_a or not atoms_b:
+        return None
+
+    coords_a = atom_coordinates(atoms_a)
+    coords_b = atom_coordinates(atoms_b)
+
+    # Calculate pairwise distances without requiring SciPy.
+    squared = (
+        np.sum(coords_a**2, axis=1)[:, None]
+        + np.sum(coords_b**2, axis=1)[None, :]
+        - 2.0 * coords_a @ coords_b.T
+    )
+
+    squared = np.maximum(squared, 0.0)
+
+    return float(np.sqrt(np.min(squared)))
+
+
+def get_protein_residues(
+    model: gemmi.Model,
+    target_chain_id: str,
+) -> list[tuple[gemmi.Residue, list[gemmi.Atom]]]:
+
+    chain = model.find_chain(target_chain_id)
+
+    if chain is None:
+        raise ValueError(
+            f"Target chain '{target_chain_id}' was not found."
+        )
+
+    residues = []
+
+    for residue in chain:
+        if residue.name.strip() not in AMINO_ACIDS:
+            continue
+
+        atoms = get_heavy_atoms(residue)
+
+        if atoms:
+            residues.append((residue, atoms))
+
+    return residues
+
+
+def analyze_structure(
+    pdb_id: str,
+    target_chain_id: str,
+) -> dict[str, Any]:
+
+    cif_path = INPUT_DIR / f"{pdb_id}.cif"
+
+    if not cif_path.exists():
+        raise FileNotFoundError(
+            f"Structure file not found: {cif_path}"
+        )
+
+    logger.info("Reading %s", cif_path)
+
+    structure = gemmi.read_structure(str(cif_path))
+
+    if len(structure) == 0:
+        raise ValueError(f"{pdb_id}: no coordinate models found.")
+
+    model = structure[0]
+
+    protein_residues = get_protein_residues(
+        model,
+        target_chain_id,
+    )
+
+    glycan_inventory = []
+    glycan_distances = []
+
+    for chain in model:
+        for glycan in chain:
+
+            glycan_name = glycan.name.strip()
+
+            if glycan_name not in GLYCAN_NAMES:
+                continue
+
+            glycan_atoms = get_heavy_atoms(glycan)
+
+            if not glycan_atoms:
+                continue
+
+            glycan_record = {
+                "chain": chain.name,
+                **residue_identifier(glycan),
+                "atom_count": len(glycan_atoms),
+                "atoms": [
+                    atom.name.strip()
+                    for atom in glycan_atoms
+                ],
+            }
+
+            glycan_inventory.append(glycan_record)
+
+            for target_residue, target_atoms in protein_residues:
+
+                distance = minimum_distance(
+                    glycan_atoms,
+                    target_atoms,
+                )
+
+                if distance is None:
+                    continue
+
+                target_info = residue_identifier(target_residue)
+
+                glycan_distances.append({
+                    "glycan_chain": chain.name,
+                    "glycan_name": glycan_name,
+                    "glycan_pdb_residue": glycan.seqid.num,
+                    "target_chain": target_chain_id,
+                    "target_pdb_residue": target_info[
+                        "pdb_residue_number"
+                    ],
+                    "target_insertion_code": target_info[
+                        "insertion_code"
+                    ],
+                    "target_residue_name": target_info[
+                        "residue_name"
+                    ],
+                    "min_distance_A": round(distance, 4),
+                })
+
+    glycan_distances.sort(
+        key=lambda item: item["min_distance_A"]
+    )
+
+    result = {
+        "pdb_id": pdb_id,
+        "target_chain": target_chain_id,
+        "method": "minimum heavy-atom Euclidean distance",
+        "distance_unit": "angstrom",
+        "glycan_identification": (
+            "Residue-name whitelist; this does not establish "
+            "covalent attachment or biological glycosylation."
+        ),
+        "glycan_count": len(glycan_inventory),
+        "glycan_atom_count": sum(
+            item["atom_count"] for item in glycan_inventory
+        ),
+        "target_residue_count": len(protein_residues),
+        "glycans": glycan_inventory,
+        "nearest_glycan_distances": glycan_distances,
+    }
+
+    return result
+
+
+def main() -> None:
+
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+
+    config = load_config()
+
+    structures = config.get("structures", [])
+
+    if not structures:
+        raise ValueError(
+            "No structures defined in configs/targets.json"
+        )
+
+    for structure_config in structures:
+
+        pdb_id = structure_config["pdb_id"]
+        target_chain = structure_config["chain_id"]
+
+        logger.info(
+            "Starting glycan analysis: %s, chain %s",
+            pdb_id,
+            target_chain,
+        )
+
+        result = analyze_structure(
+            pdb_id,
+            target_chain,
+        )
+
+        json_path = (
+            OUTPUT_DIR / f"{pdb_id}_glycan_analysis.json"
+        )
+
+        with json_path.open("w", encoding="utf-8") as handle:
+            json.dump(
+                result,
+                handle,
+                indent=2,
+                ensure_ascii=False,
+            )
+
+        csv_path = (
+            OUTPUT_DIR / f"{pdb_id}_glycan_inventory.csv"
+        )
+
+        inventory_fields = [
+            "chain",
+            "residue_name",
+            "pdb_residue_number",
+            "insertion_code",
+            "atom_count",
+            "atoms",
+        ]
+
+        with csv_path.open(
+            "w",
+            newline="",
+            encoding="utf-8",
+        ) as handle:
+
+            writer = csv.DictWriter(
+                handle,
+                fieldnames=inventory_fields,
+            )
+
+            writer.writeheader()
+
+            for item in result["glycans"]:
+                writer.writerow({
+                    **item,
+                    "residue_name": item["residue_name"],
+                    "pdb_residue_number": item[
+                        "pdb_residue_number"
+                    ],
+                    "atoms": ",".join(item["atoms"]),
+                })
+
+        logger.info(
+            "%s: %d glycans, %d target-distance records",
+            pdb_id,
+            result["glycan_count"],
+            len(result["nearest_glycan_distances"]),
+        )
+
+        logger.info("Saved %s", json_path)
+        logger.info("Saved %s", csv_path)
+
+
+if __name__ == "__main__":
+    main()
