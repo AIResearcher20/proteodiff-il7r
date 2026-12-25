@@ -1,0 +1,78 @@
+name: ProteoDiff SASA Analysis
+
+on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - "src/analyze_sasa.py"
+      - "src/analyze_sequence.py"
+      - "configs/**"
+      - "requirements.txt"
+      - ".github/workflows/sasa_analysis.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: proteodiff-sasa-analysis-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sasa-analysis:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download reference structures
+        run: |
+          python src/fetch_structure.py
+
+      - name: Prepare target chains
+        run: |
+          python src/prepare_target.py
+
+      - name: Analyze sequence and map UniProt positions
+        run: |
+          python src/analyze_sequence.py
+
+      - name: Run SASA analysis
+        run: |
+          python src/analyze_sasa.py
+
+      - name: Upload SASA results
+        uses: actions/upload-artifact@v4
+        with:
+          name: proteodiff-sasa-analysis
+          path: |
+            results/sasa_analysis/
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Commit SASA results to repository
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add results/sasa_analysis/
+
+          if git diff --cached --quiet; then
+            echo "No new SASA results to commit."
+          else
+            git commit -m "Add ProteoDiff SASA analysis results"
+            git push origin HEAD:${GITHUB_REF_NAME}
+          fi
