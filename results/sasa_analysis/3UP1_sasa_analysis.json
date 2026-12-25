@@ -8,90 +8,135 @@
   "method": "Biopython ShrakeRupley",
   "probe_radius_A": 1.4,
   "n_points": 100,
+  "calculation_scope": "Asymmetric unit; standard amino acids and recognized carbohydrate residues",
   "residue_count": 201,
-  "total_isolated_sasa_A2": 9902.289,
-  "total_complex_sasa_A2": 9255.859,
-  "total_delta_sasa_A2": 646.43,
+  "glycan_recognition": {
+    "method": "Residue-name whitelist",
+    "recognized_residue_count": 7,
+    "recognized_residues": [
+      {
+        "chain_id": "A",
+        "residue_name": "FUC",
+        "residue_number": 903,
+        "insertion_code": "",
+        "atom_count": 10
+      },
+      {
+        "chain_id": "B",
+        "residue_name": "FUC",
+        "residue_number": 303,
+        "insertion_code": "",
+        "atom_count": 10
+      },
+      {
+        "chain_id": "B",
+        "residue_name": "NGA",
+        "residue_number": 304,
+        "insertion_code": "",
+        "atom_count": 14
+      },
+      {
+        "chain_id": "C",
+        "residue_name": "NAG",
+        "residue_number": 1,
+        "insertion_code": "",
+        "atom_count": 14
+      },
+      {
+        "chain_id": "C",
+        "residue_name": "NAG",
+        "residue_number": 2,
+        "insertion_code": "",
+        "atom_count": 14
+      },
+      {
+        "chain_id": "D",
+        "residue_name": "NAG",
+        "residue_number": 1,
+        "insertion_code": "",
+        "atom_count": 14
+      },
+      {
+        "chain_id": "D",
+        "residue_name": "NAG",
+        "residue_number": 2,
+        "insertion_code": "",
+        "atom_count": 14
+      }
+    ],
+    "limitations": "Recognition by residue name does not prove biological glycosylation or complete glycan occupancy. Unrecognized carbohydrate components may be omitted."
+  },
+  "total_isolated_sasa_A2": 11791.745,
+  "total_protein_complex_sasa_A2": 11255.939,
+  "total_glycan_context_sasa_A2": 11111.988,
+  "total_protein_delta_sasa_A2": 535.806,
+  "total_glycan_context_delta_sasa_A2": 679.757,
+  "total_additional_glycan_occlusion_A2": 143.951,
   "residues": [
     {
       "pdb_residue_number": 82,
       "insertion_code": "",
       "uniprot_position": 102,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 111.629,
-      "complex_sasa_A2": 14.492,
-      "delta_sasa_A2": 97.137,
-      "buried_fraction": 0.8702
+      "isolated_sasa_A2": 115.251,
+      "protein_complex_sasa_A2": 18.114,
+      "protein_delta_sasa_A2": 97.137,
+      "glycan_context_sasa_A2": 18.114,
+      "glycan_context_delta_sasa_A2": 97.137,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.8428
     },
     {
       "pdb_residue_number": 192,
       "insertion_code": "",
       "uniprot_position": 212,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 152.547,
-      "complex_sasa_A2": 84.411,
-      "delta_sasa_A2": 68.136,
-      "buried_fraction": 0.4467
+      "isolated_sasa_A2": 161.391,
+      "protein_complex_sasa_A2": 93.255,
+      "protein_delta_sasa_A2": 68.136,
+      "glycan_context_sasa_A2": 93.255,
+      "glycan_context_delta_sasa_A2": 68.136,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.4222
     },
     {
       "pdb_residue_number": 80,
       "insertion_code": "",
       "uniprot_position": 100,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 56.622,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 56.622,
-      "buried_fraction": 1.0
-    },
-    {
-      "pdb_residue_number": 136,
-      "insertion_code": "",
-      "uniprot_position": 156,
-      "residue_name": "GLN",
-      "isolated_sasa_A2": 160.843,
-      "complex_sasa_A2": 115.289,
-      "delta_sasa_A2": 45.555,
-      "buried_fraction": 0.2832
+      "isolated_sasa_A2": 77.661,
+      "protein_complex_sasa_A2": 13.266,
+      "protein_delta_sasa_A2": 64.395,
+      "glycan_context_sasa_A2": 13.266,
+      "glycan_context_delta_sasa_A2": 64.395,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.8292
     },
     {
       "pdb_residue_number": 139,
       "insertion_code": "",
       "uniprot_position": 159,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 76.418,
-      "complex_sasa_A2": 32.825,
-      "delta_sasa_A2": 43.593,
-      "buried_fraction": 0.5705
+      "isolated_sasa_A2": 93.697,
+      "protein_complex_sasa_A2": 47.961,
+      "protein_delta_sasa_A2": 45.736,
+      "glycan_context_sasa_A2": 47.961,
+      "glycan_context_delta_sasa_A2": 45.736,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.4881
     },
     {
       "pdb_residue_number": 59,
       "insertion_code": "",
       "uniprot_position": 79,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 160.345,
-      "complex_sasa_A2": 117.778,
-      "delta_sasa_A2": 42.567,
-      "buried_fraction": 0.2655
-    },
-    {
-      "pdb_residue_number": 141,
-      "insertion_code": "",
-      "uniprot_position": 161,
-      "residue_name": "LYS",
-      "isolated_sasa_A2": 109.027,
-      "complex_sasa_A2": 72.482,
-      "delta_sasa_A2": 36.545,
-      "buried_fraction": 0.3352
-    },
-    {
-      "pdb_residue_number": 131,
-      "insertion_code": "",
-      "uniprot_position": 151,
-      "residue_name": "ASN",
-      "isolated_sasa_A2": 39.56,
-      "complex_sasa_A2": 3.351,
-      "delta_sasa_A2": 36.209,
-      "buried_fraction": 0.9153
+      "isolated_sasa_A2": 164.63,
+      "protein_complex_sasa_A2": 122.064,
+      "protein_delta_sasa_A2": 42.567,
+      "glycan_context_sasa_A2": 122.064,
+      "glycan_context_delta_sasa_A2": 42.567,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.2586
     },
     {
       "pdb_residue_number": 138,
@@ -99,199 +144,220 @@
       "uniprot_position": 158,
       "residue_name": "LYS",
       "isolated_sasa_A2": 134.984,
-      "complex_sasa_A2": 99.181,
-      "delta_sasa_A2": 35.802,
-      "buried_fraction": 0.2652
+      "protein_complex_sasa_A2": 99.181,
+      "protein_delta_sasa_A2": 35.802,
+      "glycan_context_sasa_A2": 99.181,
+      "glycan_context_delta_sasa_A2": 35.802,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.2652
     },
     {
       "pdb_residue_number": 58,
       "insertion_code": "",
       "uniprot_position": 78,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 43.475,
-      "complex_sasa_A2": 21.737,
-      "delta_sasa_A2": 21.737,
-      "buried_fraction": 0.5
+      "isolated_sasa_A2": 45.89,
+      "protein_complex_sasa_A2": 24.153,
+      "protein_delta_sasa_A2": 21.737,
+      "glycan_context_sasa_A2": 24.153,
+      "glycan_context_delta_sasa_A2": 21.737,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.4737
     },
     {
       "pdb_residue_number": 81,
       "insertion_code": "",
       "uniprot_position": 101,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 26.005,
-      "complex_sasa_A2": 4.286,
-      "delta_sasa_A2": 21.719,
-      "buried_fraction": 0.8352
-    },
-    {
-      "pdb_residue_number": 191,
-      "insertion_code": "",
-      "uniprot_position": 211,
-      "residue_name": "HIS",
-      "isolated_sasa_A2": 114.04,
-      "complex_sasa_A2": 96.039,
-      "delta_sasa_A2": 18.0,
-      "buried_fraction": 0.1578
+      "isolated_sasa_A2": 34.231,
+      "protein_complex_sasa_A2": 12.511,
+      "protein_delta_sasa_A2": 21.719,
+      "glycan_context_sasa_A2": 12.511,
+      "glycan_context_delta_sasa_A2": 21.719,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.6345
     },
     {
       "pdb_residue_number": 57,
       "insertion_code": "",
       "uniprot_position": 77,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 18.215,
-      "complex_sasa_A2": 1.071,
-      "delta_sasa_A2": 17.143,
-      "buried_fraction": 0.9412
+      "isolated_sasa_A2": 22.501,
+      "protein_complex_sasa_A2": 1.071,
+      "protein_delta_sasa_A2": 21.429,
+      "glycan_context_sasa_A2": 1.071,
+      "glycan_context_delta_sasa_A2": 21.429,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.9524
     },
     {
       "pdb_residue_number": 56,
       "insertion_code": "",
       "uniprot_position": 76,
       "residue_name": "ALA",
-      "isolated_sasa_A2": 17.088,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 17.088,
-      "buried_fraction": 1.0
+      "isolated_sasa_A2": 22.626,
+      "protein_complex_sasa_A2": 4.444,
+      "protein_delta_sasa_A2": 18.182,
+      "glycan_context_sasa_A2": 4.444,
+      "glycan_context_delta_sasa_A2": 18.182,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.8036
     },
     {
       "pdb_residue_number": 61,
       "insertion_code": "",
       "uniprot_position": 81,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 136.456,
-      "complex_sasa_A2": 119.549,
-      "delta_sasa_A2": 16.907,
-      "buried_fraction": 0.1239
-    },
-    {
-      "pdb_residue_number": 83,
-      "insertion_code": "",
-      "uniprot_position": 103,
-      "residue_name": "GLY",
-      "isolated_sasa_A2": 25.656,
-      "complex_sasa_A2": 8.977,
-      "delta_sasa_A2": 16.679,
-      "buried_fraction": 0.6501
-    },
-    {
-      "pdb_residue_number": 193,
-      "insertion_code": "",
-      "uniprot_position": 213,
-      "residue_name": "PHE",
-      "isolated_sasa_A2": 23.608,
-      "complex_sasa_A2": 10.324,
-      "delta_sasa_A2": 13.284,
-      "buried_fraction": 0.5627
+      "isolated_sasa_A2": 175.329,
+      "protein_complex_sasa_A2": 157.215,
+      "protein_delta_sasa_A2": 18.114,
+      "glycan_context_sasa_A2": 157.215,
+      "glycan_context_delta_sasa_A2": 18.114,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.1033
     },
     {
       "pdb_residue_number": 55,
       "insertion_code": "",
       "uniprot_position": 75,
       "residue_name": "GLY",
-      "isolated_sasa_A2": 14.492,
-      "complex_sasa_A2": 3.623,
-      "delta_sasa_A2": 10.869,
-      "buried_fraction": 0.75
+      "isolated_sasa_A2": 28.869,
+      "protein_complex_sasa_A2": 11.962,
+      "protein_delta_sasa_A2": 16.907,
+      "glycan_context_sasa_A2": 11.962,
+      "glycan_context_delta_sasa_A2": 16.907,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.5856
     },
     {
-      "pdb_residue_number": 113,
+      "pdb_residue_number": 83,
       "insertion_code": "",
-      "uniprot_position": 133,
+      "uniprot_position": 103,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 41.881,
+      "protein_complex_sasa_A2": 28.598,
+      "protein_delta_sasa_A2": 13.284,
+      "glycan_context_sasa_A2": 28.598,
+      "glycan_context_delta_sasa_A2": 13.284,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.3172
+    },
+    {
+      "pdb_residue_number": 193,
+      "insertion_code": "",
+      "uniprot_position": 213,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 16.907,
-      "complex_sasa_A2": 7.246,
-      "delta_sasa_A2": 9.661,
-      "buried_fraction": 0.5714
+      "isolated_sasa_A2": 27.095,
+      "protein_complex_sasa_A2": 13.811,
+      "protein_delta_sasa_A2": 13.284,
+      "glycan_context_sasa_A2": 13.811,
+      "glycan_context_delta_sasa_A2": 13.284,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.4903
+    },
+    {
+      "pdb_residue_number": 141,
+      "insertion_code": "",
+      "uniprot_position": 161,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 118.67,
+      "protein_complex_sasa_A2": 106.641,
+      "protein_delta_sasa_A2": 12.029,
+      "glycan_context_sasa_A2": 106.641,
+      "glycan_context_delta_sasa_A2": 12.029,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.1014
     },
     {
       "pdb_residue_number": 84,
       "insertion_code": "",
       "uniprot_position": 104,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 107.893,
-      "complex_sasa_A2": 99.322,
-      "delta_sasa_A2": 8.572,
-      "buried_fraction": 0.0794
+      "isolated_sasa_A2": 131.911,
+      "protein_complex_sasa_A2": 120.102,
+      "protein_delta_sasa_A2": 11.808,
+      "glycan_context_sasa_A2": 120.102,
+      "glycan_context_delta_sasa_A2": 11.808,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0895
     },
     {
       "pdb_residue_number": 60,
       "insertion_code": "",
       "uniprot_position": 80,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 37.028,
-      "complex_sasa_A2": 30.191,
-      "delta_sasa_A2": 6.837,
-      "buried_fraction": 0.1847
-    },
-    {
-      "pdb_residue_number": 130,
-      "insertion_code": "",
-      "uniprot_position": 150,
-      "residue_name": "PHE",
-      "isolated_sasa_A2": 17.688,
-      "complex_sasa_A2": 15.545,
-      "delta_sasa_A2": 2.143,
-      "buried_fraction": 0.1212
+      "isolated_sasa_A2": 53.254,
+      "protein_complex_sasa_A2": 42.131,
+      "protein_delta_sasa_A2": 11.123,
+      "glycan_context_sasa_A2": 42.131,
+      "glycan_context_delta_sasa_A2": 11.123,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.2089
     },
     {
       "pdb_residue_number": 104,
       "insertion_code": "",
       "uniprot_position": 124,
       "residue_name": "THR",
-      "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 1.208,
-      "buried_fraction": 1.0
+      "isolated_sasa_A2": 5.493,
+      "protein_complex_sasa_A2": 4.286,
+      "protein_delta_sasa_A2": 1.208,
+      "glycan_context_sasa_A2": 4.286,
+      "glycan_context_delta_sasa_A2": 1.208,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.2198
     },
     {
-      "pdb_residue_number": 133,
+      "pdb_residue_number": 191,
       "insertion_code": "",
-      "uniprot_position": 153,
-      "residue_name": "SER",
-      "isolated_sasa_A2": 17.842,
-      "complex_sasa_A2": 16.634,
-      "delta_sasa_A2": 1.208,
-      "buried_fraction": 0.0677
-    },
-    {
-      "pdb_residue_number": 135,
-      "insertion_code": "",
-      "uniprot_position": 155,
-      "residue_name": "LEU",
-      "isolated_sasa_A2": 99.244,
-      "complex_sasa_A2": 98.037,
-      "delta_sasa_A2": 1.208,
-      "buried_fraction": 0.0122
+      "uniprot_position": 211,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 117.254,
+      "protein_complex_sasa_A2": 116.046,
+      "protein_delta_sasa_A2": 1.208,
+      "glycan_context_sasa_A2": 116.046,
+      "glycan_context_delta_sasa_A2": 1.208,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0103
     },
     {
       "pdb_residue_number": 12,
       "insertion_code": "",
       "uniprot_position": 32,
       "residue_name": "ASP",
-      "isolated_sasa_A2": 152.643,
-      "complex_sasa_A2": 152.643,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 182.666,
+      "protein_complex_sasa_A2": 182.666,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 182.666,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 13,
       "insertion_code": "",
       "uniprot_position": 33,
       "residue_name": "ALA",
-      "isolated_sasa_A2": 64.443,
-      "complex_sasa_A2": 64.443,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 71.944,
+      "protein_complex_sasa_A2": 71.944,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 71.944,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 14,
       "insertion_code": "",
       "uniprot_position": 34,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 101.161,
-      "complex_sasa_A2": 101.161,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 107.2,
+      "protein_complex_sasa_A2": 107.2,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 107.2,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 15,
@@ -299,9 +365,12 @@
       "uniprot_position": 35,
       "residue_name": "LEU",
       "isolated_sasa_A2": 127.395,
-      "complex_sasa_A2": 127.395,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 127.395,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 127.395,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 16,
@@ -309,9 +378,12 @@
       "uniprot_position": 36,
       "residue_name": "ASP",
       "isolated_sasa_A2": 117.097,
-      "complex_sasa_A2": 117.097,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 117.097,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 117.097,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 17,
@@ -319,69 +391,90 @@
       "uniprot_position": 37,
       "residue_name": "ASP",
       "isolated_sasa_A2": 38.046,
-      "complex_sasa_A2": 38.046,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 38.046,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 38.046,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 18,
       "insertion_code": "",
       "uniprot_position": 38,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 54.544,
-      "complex_sasa_A2": 54.544,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 55.615,
+      "protein_complex_sasa_A2": 55.615,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 55.615,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 19,
       "insertion_code": "",
       "uniprot_position": 39,
       "residue_name": "SER",
-      "isolated_sasa_A2": 31.108,
-      "complex_sasa_A2": 31.108,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 41.977,
+      "protein_complex_sasa_A2": 41.977,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 41.977,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 20,
       "insertion_code": "",
       "uniprot_position": 40,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 3.351,
-      "complex_sasa_A2": 3.351,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 9.002,
+      "protein_complex_sasa_A2": 9.002,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 9.002,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 21,
       "insertion_code": "",
       "uniprot_position": 41,
       "residue_name": "SER",
-      "isolated_sasa_A2": 30.836,
-      "complex_sasa_A2": 30.836,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 59.511,
+      "protein_complex_sasa_A2": 59.511,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 59.511,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 22,
       "insertion_code": "",
       "uniprot_position": 42,
       "residue_name": "CYS",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 9.846,
+      "protein_complex_sasa_A2": 9.846,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 9.846,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 23,
       "insertion_code": "",
       "uniprot_position": 43,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 1.071,
-      "complex_sasa_A2": 1.071,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 69.444,
+      "protein_complex_sasa_A2": 69.444,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 69.444,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 24,
@@ -389,49 +482,64 @@
       "uniprot_position": 44,
       "residue_name": "SER",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 25,
       "insertion_code": "",
       "uniprot_position": 45,
       "residue_name": "GLN",
-      "isolated_sasa_A2": 5.357,
-      "complex_sasa_A2": 5.357,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 34.872,
+      "protein_complex_sasa_A2": 34.872,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 34.872,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 26,
       "insertion_code": "",
       "uniprot_position": 46,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 3.281,
+      "protein_complex_sasa_A2": 3.281,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 3.281,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 27,
       "insertion_code": "",
       "uniprot_position": 47,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 12.994,
-      "complex_sasa_A2": 12.994,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 23.981,
+      "protein_complex_sasa_A2": 23.981,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 23.981,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 28,
       "insertion_code": "",
       "uniprot_position": 48,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 29.9,
-      "complex_sasa_A2": 29.9,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 47.997,
+      "protein_complex_sasa_A2": 47.997,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 47.997,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 29,
@@ -439,19 +547,25 @@
       "uniprot_position": 49,
       "residue_name": "ASN",
       "isolated_sasa_A2": 94.282,
-      "complex_sasa_A2": 94.282,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 94.282,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 94.282,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 30,
       "insertion_code": "",
       "uniprot_position": 50,
       "residue_name": "GLY",
-      "isolated_sasa_A2": 43.52,
-      "complex_sasa_A2": 43.52,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 60.747,
+      "protein_complex_sasa_A2": 60.747,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 60.747,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 31,
@@ -459,39 +573,51 @@
       "uniprot_position": 51,
       "residue_name": "SER",
       "isolated_sasa_A2": 68.619,
-      "complex_sasa_A2": 68.619,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 68.619,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 68.619,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 32,
       "insertion_code": "",
       "uniprot_position": 52,
       "residue_name": "GLN",
-      "isolated_sasa_A2": 33.153,
-      "complex_sasa_A2": 33.153,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 45.183,
+      "protein_complex_sasa_A2": 45.183,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 45.183,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 33,
       "insertion_code": "",
       "uniprot_position": 53,
       "residue_name": "HIS",
-      "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 1.208,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 7.769,
+      "protein_complex_sasa_A2": 7.769,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 7.769,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 34,
       "insertion_code": "",
       "uniprot_position": 54,
       "residue_name": "SER",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 3.214,
+      "protein_complex_sasa_A2": 3.214,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 3.214,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 35,
@@ -499,19 +625,25 @@
       "uniprot_position": 55,
       "residue_name": "LEU",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 36,
       "insertion_code": "",
       "uniprot_position": 56,
       "residue_name": "THR",
-      "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 1.208,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 11.395,
+      "protein_complex_sasa_A2": 11.395,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 11.395,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 37,
@@ -519,29 +651,38 @@
       "uniprot_position": 57,
       "residue_name": "CYS",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 38,
       "insertion_code": "",
       "uniprot_position": 58,
       "residue_name": "ALA",
-      "isolated_sasa_A2": 15.563,
-      "complex_sasa_A2": 15.563,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 30.055,
+      "protein_complex_sasa_A2": 30.055,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 30.055,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 39,
       "insertion_code": "",
       "uniprot_position": 59,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 11.786,
-      "complex_sasa_A2": 11.786,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 17.552,
+      "protein_complex_sasa_A2": 17.552,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 17.552,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 40,
@@ -549,29 +690,38 @@
       "uniprot_position": 60,
       "residue_name": "GLU",
       "isolated_sasa_A2": 107.472,
-      "complex_sasa_A2": 107.472,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 107.472,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 107.472,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 41,
       "insertion_code": "",
       "uniprot_position": 61,
       "residue_name": "ASP",
-      "isolated_sasa_A2": 54.957,
-      "complex_sasa_A2": 54.957,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 57.1,
+      "protein_complex_sasa_A2": 57.1,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 57.1,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 42,
       "insertion_code": "",
       "uniprot_position": 62,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 100.061,
-      "complex_sasa_A2": 100.061,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 101.269,
+      "protein_complex_sasa_A2": 101.269,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 101.269,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 43,
@@ -579,9 +729,12 @@
       "uniprot_position": 63,
       "residue_name": "ASP",
       "isolated_sasa_A2": 140.279,
-      "complex_sasa_A2": 140.279,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 140.279,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 140.279,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 44,
@@ -589,9 +742,12 @@
       "uniprot_position": 64,
       "residue_name": "VAL",
       "isolated_sasa_A2": 16.384,
-      "complex_sasa_A2": 16.384,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 16.384,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 16.384,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 45,
@@ -599,19 +755,25 @@
       "uniprot_position": 65,
       "residue_name": "ASN",
       "isolated_sasa_A2": 104.41,
-      "complex_sasa_A2": 104.41,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 104.41,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 104.41,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 46,
       "insertion_code": "",
       "uniprot_position": 66,
       "residue_name": "THR",
-      "isolated_sasa_A2": 4.444,
-      "complex_sasa_A2": 4.444,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 5.652,
+      "protein_complex_sasa_A2": 5.652,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 5.652,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 47,
@@ -619,9 +781,12 @@
       "uniprot_position": 67,
       "residue_name": "THR",
       "isolated_sasa_A2": 91.844,
-      "complex_sasa_A2": 91.844,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 91.844,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 91.844,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 48,
@@ -629,9 +794,12 @@
       "uniprot_position": 68,
       "residue_name": "ASN",
       "isolated_sasa_A2": 103.177,
-      "complex_sasa_A2": 103.177,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 103.177,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 103.177,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 49,
@@ -639,39 +807,51 @@
       "uniprot_position": 69,
       "residue_name": "LEU",
       "isolated_sasa_A2": 9.661,
-      "complex_sasa_A2": 9.661,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 9.661,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 9.661,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 50,
       "insertion_code": "",
       "uniprot_position": 70,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 67.147,
-      "complex_sasa_A2": 67.147,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 78.016,
+      "protein_complex_sasa_A2": 78.016,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 78.016,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 51,
       "insertion_code": "",
       "uniprot_position": 71,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 1.071,
+      "protein_complex_sasa_A2": 1.071,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 1.071,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 52,
       "insertion_code": "",
       "uniprot_position": 72,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 26.923,
-      "complex_sasa_A2": 26.923,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 33.351,
+      "protein_complex_sasa_A2": 33.351,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 33.351,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 53,
@@ -679,59 +859,77 @@
       "uniprot_position": 73,
       "residue_name": "ILE",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 54,
       "insertion_code": "",
       "uniprot_position": 74,
       "residue_name": "CYS",
-      "isolated_sasa_A2": 29.525,
-      "complex_sasa_A2": 29.525,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 35.563,
+      "protein_complex_sasa_A2": 35.563,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 35.563,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 62,
       "insertion_code": "",
       "uniprot_position": 82,
       "residue_name": "CYS",
-      "isolated_sasa_A2": 28.361,
-      "complex_sasa_A2": 28.361,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 51.939,
+      "protein_complex_sasa_A2": 51.939,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 51.939,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 63,
       "insertion_code": "",
       "uniprot_position": 83,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 27.775,
-      "complex_sasa_A2": 27.775,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 35.021,
+      "protein_complex_sasa_A2": 35.021,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 35.021,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 64,
       "insertion_code": "",
       "uniprot_position": 84,
       "residue_name": "ASN",
-      "isolated_sasa_A2": 89.507,
-      "complex_sasa_A2": 89.507,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 109.857,
+      "protein_complex_sasa_A2": 109.857,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 109.857,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 65,
       "insertion_code": "",
       "uniprot_position": 85,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 10.715,
-      "complex_sasa_A2": 10.715,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 12.858,
+      "protein_complex_sasa_A2": 12.858,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 12.858,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 66,
@@ -739,9 +937,12 @@
       "uniprot_position": 86,
       "residue_name": "ARG",
       "isolated_sasa_A2": 125.312,
-      "complex_sasa_A2": 125.312,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 125.312,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 125.312,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 67,
@@ -749,9 +950,12 @@
       "uniprot_position": 87,
       "residue_name": "LYS",
       "isolated_sasa_A2": 74.611,
-      "complex_sasa_A2": 74.611,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 74.611,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 74.611,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 68,
@@ -759,9 +963,12 @@
       "uniprot_position": 88,
       "residue_name": "LEU",
       "isolated_sasa_A2": 78.478,
-      "complex_sasa_A2": 78.478,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 78.478,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 78.478,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 69,
@@ -769,29 +976,38 @@
       "uniprot_position": 89,
       "residue_name": "GLN",
       "isolated_sasa_A2": 167.519,
-      "complex_sasa_A2": 167.519,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 167.519,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 167.519,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 70,
       "insertion_code": "",
       "uniprot_position": 90,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 78.969,
-      "complex_sasa_A2": 78.969,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 88.748,
+      "protein_complex_sasa_A2": 88.748,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 88.748,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 71,
       "insertion_code": "",
       "uniprot_position": 91,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 43.475,
-      "complex_sasa_A2": 43.475,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 64.004,
+      "protein_complex_sasa_A2": 64.004,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 64.004,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 72,
@@ -799,89 +1015,116 @@
       "uniprot_position": 92,
       "residue_name": "TYR",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 73,
       "insertion_code": "",
       "uniprot_position": 93,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 26.568,
-      "complex_sasa_A2": 26.568,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 42.267,
+      "protein_complex_sasa_A2": 42.267,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 42.267,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 74,
       "insertion_code": "",
       "uniprot_position": 94,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 7.246,
-      "complex_sasa_A2": 7.246,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 8.453,
+      "protein_complex_sasa_A2": 8.453,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 8.453,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 75,
       "insertion_code": "",
       "uniprot_position": 95,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 78.555,
-      "complex_sasa_A2": 78.555,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 91.413,
+      "protein_complex_sasa_A2": 91.413,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 91.413,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 76,
       "insertion_code": "",
       "uniprot_position": 96,
       "residue_name": "THR",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 12.603,
+      "protein_complex_sasa_A2": 12.603,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 12.603,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 77,
       "insertion_code": "",
       "uniprot_position": 97,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 95.356,
-      "complex_sasa_A2": 95.356,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 122.952,
+      "protein_complex_sasa_A2": 122.952,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 122.952,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 78,
       "insertion_code": "",
       "uniprot_position": 98,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 44.589,
-      "complex_sasa_A2": 44.589,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 71.928,
+      "protein_complex_sasa_A2": 71.928,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 71.928,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 79,
       "insertion_code": "",
       "uniprot_position": 99,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 10.715,
+      "protein_complex_sasa_A2": 10.715,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 10.715,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 85,
       "insertion_code": "",
       "uniprot_position": 105,
       "residue_name": "SER",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 1.071,
+      "protein_complex_sasa_A2": 1.071,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 1.071,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 86,
@@ -889,9 +1132,12 @@
       "uniprot_position": 106,
       "residue_name": "ASN",
       "isolated_sasa_A2": 48.282,
-      "complex_sasa_A2": 48.282,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 48.282,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 48.282,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 87,
@@ -899,9 +1145,12 @@
       "uniprot_position": 107,
       "residue_name": "ILE",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 88,
@@ -909,9 +1158,12 @@
       "uniprot_position": 108,
       "residue_name": "CYS",
       "isolated_sasa_A2": 10.294,
-      "complex_sasa_A2": 10.294,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 10.294,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 10.294,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 89,
@@ -919,19 +1171,25 @@
       "uniprot_position": 109,
       "residue_name": "VAL",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 90,
       "insertion_code": "",
       "uniprot_position": 110,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 22.556,
-      "complex_sasa_A2": 22.556,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 31.533,
+      "protein_complex_sasa_A2": 31.533,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 31.533,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 91,
@@ -939,9 +1197,12 @@
       "uniprot_position": 111,
       "residue_name": "VAL",
       "isolated_sasa_A2": 68.953,
-      "complex_sasa_A2": 68.953,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 68.953,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 68.953,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 92,
@@ -949,39 +1210,51 @@
       "uniprot_position": 112,
       "residue_name": "GLY",
       "isolated_sasa_A2": 54.348,
-      "complex_sasa_A2": 54.348,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 54.348,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 54.348,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 93,
       "insertion_code": "",
       "uniprot_position": 113,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 161.604,
-      "complex_sasa_A2": 161.604,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 163.747,
+      "protein_complex_sasa_A2": 163.747,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 163.747,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 94,
       "insertion_code": "",
       "uniprot_position": 114,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 154.206,
-      "complex_sasa_A2": 154.206,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 161.452,
+      "protein_complex_sasa_A2": 161.452,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 161.452,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 95,
       "insertion_code": "",
       "uniprot_position": 115,
       "residue_name": "SER",
-      "isolated_sasa_A2": 49.441,
-      "complex_sasa_A2": 49.441,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 60.789,
+      "protein_complex_sasa_A2": 60.789,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 60.789,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 96,
@@ -989,19 +1262,25 @@
       "uniprot_position": 116,
       "residue_name": "LEU",
       "isolated_sasa_A2": 73.884,
-      "complex_sasa_A2": 73.884,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 73.884,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 73.884,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 97,
       "insertion_code": "",
       "uniprot_position": 117,
       "residue_name": "THR",
-      "isolated_sasa_A2": 37.655,
-      "complex_sasa_A2": 37.655,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 42.077,
+      "protein_complex_sasa_A2": 42.077,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 42.077,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 98,
@@ -1009,79 +1288,103 @@
       "uniprot_position": 118,
       "residue_name": "CYS",
       "isolated_sasa_A2": 53.905,
-      "complex_sasa_A2": 53.905,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 53.905,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 53.905,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 99,
       "insertion_code": "",
       "uniprot_position": 119,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 59.832,
-      "complex_sasa_A2": 59.832,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 82.958,
+      "protein_complex_sasa_A2": 82.958,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 82.958,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 100,
       "insertion_code": "",
       "uniprot_position": 120,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 151.229,
-      "complex_sasa_A2": 151.229,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 156.587,
+      "protein_complex_sasa_A2": 156.587,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 156.587,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 101,
       "insertion_code": "",
       "uniprot_position": 121,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 4.831,
-      "complex_sasa_A2": 4.831,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 10.869,
+      "protein_complex_sasa_A2": 10.869,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 10.869,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 102,
       "insertion_code": "",
       "uniprot_position": 122,
       "residue_name": "ASP",
-      "isolated_sasa_A2": 26.786,
-      "complex_sasa_A2": 26.786,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 33.554,
+      "protein_complex_sasa_A2": 33.554,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 33.554,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 103,
       "insertion_code": "",
       "uniprot_position": 123,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 5.924,
+      "protein_complex_sasa_A2": 5.924,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 5.924,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 105,
       "insertion_code": "",
       "uniprot_position": 125,
       "residue_name": "THR",
-      "isolated_sasa_A2": 36.193,
-      "complex_sasa_A2": 36.193,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 53.082,
+      "protein_complex_sasa_A2": 53.082,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 53.082,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 106,
       "insertion_code": "",
       "uniprot_position": 126,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 10.869,
-      "complex_sasa_A2": 10.869,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 18.114,
+      "protein_complex_sasa_A2": 18.114,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 18.114,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 107,
@@ -1089,89 +1392,129 @@
       "uniprot_position": 127,
       "residue_name": "VAL",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 108,
       "insertion_code": "",
       "uniprot_position": 128,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 1.094,
-      "complex_sasa_A2": 1.094,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 29.552,
+      "protein_complex_sasa_A2": 29.552,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 29.552,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 109,
       "insertion_code": "",
       "uniprot_position": 129,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 2.143,
+      "protein_complex_sasa_A2": 2.143,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 2.143,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 110,
       "insertion_code": "",
       "uniprot_position": 130,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 7.636,
-      "complex_sasa_A2": 7.636,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 43.149,
+      "protein_complex_sasa_A2": 43.149,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 43.149,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 111,
       "insertion_code": "",
       "uniprot_position": 131,
       "residue_name": "ALA",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 37.578,
+      "protein_complex_sasa_A2": 37.578,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 37.578,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 112,
       "insertion_code": "",
       "uniprot_position": 132,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 3.214,
+      "protein_complex_sasa_A2": 3.214,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 3.214,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 113,
+      "insertion_code": "",
+      "uniprot_position": 133,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 71.25,
+      "protein_complex_sasa_A2": 71.25,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 37.436,
+      "glycan_context_delta_sasa_A2": 33.814,
+      "glycan_occlusion_A2": 33.814,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 114,
       "insertion_code": "",
       "uniprot_position": 134,
       "residue_name": "ASP",
-      "isolated_sasa_A2": 59.22,
-      "complex_sasa_A2": 59.22,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 107.609,
+      "protein_complex_sasa_A2": 107.609,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 95.823,
+      "glycan_context_delta_sasa_A2": 11.786,
+      "glycan_occlusion_A2": 11.786,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 115,
       "insertion_code": "",
       "uniprot_position": 135,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 7.636,
-      "complex_sasa_A2": 7.636,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 27.692,
+      "protein_complex_sasa_A2": 27.692,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 27.692,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 116,
       "insertion_code": "",
       "uniprot_position": 136,
       "residue_name": "SER",
-      "isolated_sasa_A2": 29.492,
-      "complex_sasa_A2": 29.492,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 33.778,
+      "protein_complex_sasa_A2": 33.778,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 33.778,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 117,
@@ -1179,39 +1522,51 @@
       "uniprot_position": 137,
       "residue_name": "VAL",
       "isolated_sasa_A2": 15.0,
-      "complex_sasa_A2": 15.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 15.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 15.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 118,
       "insertion_code": "",
       "uniprot_position": 138,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 62.797,
-      "complex_sasa_A2": 62.797,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 80.911,
+      "protein_complex_sasa_A2": 80.911,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 80.911,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 119,
       "insertion_code": "",
       "uniprot_position": 139,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 55.63,
-      "complex_sasa_A2": 55.63,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 66.753,
+      "protein_complex_sasa_A2": 66.753,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 66.753,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 120,
       "insertion_code": "",
       "uniprot_position": 140,
       "residue_name": "ARG",
-      "isolated_sasa_A2": 74.8,
-      "complex_sasa_A2": 74.8,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 101.435,
+      "protein_complex_sasa_A2": 101.435,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 101.435,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 121,
@@ -1219,9 +1574,12 @@
       "uniprot_position": 141,
       "residue_name": "GLU",
       "isolated_sasa_A2": 159.782,
-      "complex_sasa_A2": 159.782,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 159.782,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 159.782,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 122,
@@ -1229,29 +1587,38 @@
       "uniprot_position": 142,
       "residue_name": "GLY",
       "isolated_sasa_A2": 78.896,
-      "complex_sasa_A2": 78.896,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 78.896,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 78.896,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 123,
       "insertion_code": "",
       "uniprot_position": 143,
       "residue_name": "ALA",
-      "isolated_sasa_A2": 51.822,
-      "complex_sasa_A2": 51.822,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 55.037,
+      "protein_complex_sasa_A2": 55.037,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 55.037,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 124,
       "insertion_code": "",
       "uniprot_position": 144,
       "residue_name": "ASN",
-      "isolated_sasa_A2": 65.061,
-      "complex_sasa_A2": 65.061,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 81.173,
+      "protein_complex_sasa_A2": 81.173,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 81.173,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 125,
@@ -1259,9 +1626,12 @@
       "uniprot_position": 145,
       "residue_name": "ASP",
       "isolated_sasa_A2": 11.786,
-      "complex_sasa_A2": 11.786,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 11.786,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 11.786,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 126,
@@ -1269,19 +1639,25 @@
       "uniprot_position": 146,
       "residue_name": "PHE",
       "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 1.208,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 1.208,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 1.208,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 127,
       "insertion_code": "",
       "uniprot_position": 147,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 1.208,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 25.088,
+      "protein_complex_sasa_A2": 25.088,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 25.088,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 128,
@@ -1289,79 +1665,168 @@
       "uniprot_position": 148,
       "residue_name": "VAL",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 129,
       "insertion_code": "",
       "uniprot_position": 149,
       "residue_name": "THR",
-      "isolated_sasa_A2": 37.945,
-      "complex_sasa_A2": 37.945,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 48.269,
+      "protein_complex_sasa_A2": 48.269,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 48.269,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 130,
+      "insertion_code": "",
+      "uniprot_position": 150,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 17.688,
+      "protein_complex_sasa_A2": 17.688,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 15.545,
+      "glycan_context_delta_sasa_A2": 2.143,
+      "glycan_occlusion_A2": 2.143,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 131,
+      "insertion_code": "",
+      "uniprot_position": 151,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 51.589,
+      "protein_complex_sasa_A2": 51.589,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 3.351,
+      "glycan_context_delta_sasa_A2": 48.239,
+      "glycan_occlusion_A2": 48.239,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 132,
       "insertion_code": "",
       "uniprot_position": 152,
       "residue_name": "THR",
-      "isolated_sasa_A2": 1.071,
-      "complex_sasa_A2": 1.071,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 4.694,
+      "protein_complex_sasa_A2": 4.694,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 4.694,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 133,
+      "insertion_code": "",
+      "uniprot_position": 153,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 28.711,
+      "protein_complex_sasa_A2": 28.711,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 27.503,
+      "glycan_context_delta_sasa_A2": 1.208,
+      "glycan_occlusion_A2": 1.208,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 134,
       "insertion_code": "",
       "uniprot_position": 154,
       "residue_name": "HIS",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 4.831,
+      "protein_complex_sasa_A2": 4.831,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 4.831,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 135,
+      "insertion_code": "",
+      "uniprot_position": 155,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 107.698,
+      "protein_complex_sasa_A2": 107.698,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 106.49,
+      "glycan_context_delta_sasa_A2": 1.208,
+      "glycan_occlusion_A2": 1.208,
+      "protein_buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 136,
+      "insertion_code": "",
+      "uniprot_position": 156,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 167.272,
+      "protein_complex_sasa_A2": 167.272,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 121.718,
+      "glycan_context_delta_sasa_A2": 45.555,
+      "glycan_occlusion_A2": 45.555,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 137,
       "insertion_code": "",
       "uniprot_position": 157,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 11.944,
-      "complex_sasa_A2": 11.944,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 24.316,
+      "protein_complex_sasa_A2": 24.316,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 24.316,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 140,
       "insertion_code": "",
       "uniprot_position": 160,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 2.415,
+      "protein_complex_sasa_A2": 2.415,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 2.415,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 142,
       "insertion_code": "",
       "uniprot_position": 162,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 55.551,
-      "complex_sasa_A2": 55.551,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 62.41,
+      "protein_complex_sasa_A2": 62.41,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 62.41,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 143,
       "insertion_code": "",
       "uniprot_position": 163,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 5.696,
+      "protein_complex_sasa_A2": 5.696,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 5.696,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 144,
@@ -1369,19 +1834,25 @@
       "uniprot_position": 164,
       "residue_name": "MET",
       "isolated_sasa_A2": 58.5,
-      "complex_sasa_A2": 58.5,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 58.5,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 58.5,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 145,
       "insertion_code": "",
       "uniprot_position": 165,
       "residue_name": "HIS",
-      "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "isolated_sasa_A2": 4.374,
+      "protein_complex_sasa_A2": 4.374,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 4.374,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 146,
@@ -1389,9 +1860,12 @@
       "uniprot_position": 166,
       "residue_name": "ASP",
       "isolated_sasa_A2": 6.565,
-      "complex_sasa_A2": 6.565,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 6.565,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 6.565,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 147,
@@ -1399,9 +1873,12 @@
       "uniprot_position": 167,
       "residue_name": "VAL",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 148,
@@ -1409,19 +1886,25 @@
       "uniprot_position": 168,
       "residue_name": "ALA",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 149,
       "insertion_code": "",
       "uniprot_position": 169,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 22.246,
-      "complex_sasa_A2": 22.246,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 26.532,
+      "protein_complex_sasa_A2": 26.532,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 26.532,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 150,
@@ -1429,9 +1912,12 @@
       "uniprot_position": 170,
       "residue_name": "ARG",
       "isolated_sasa_A2": 55.022,
-      "complex_sasa_A2": 55.022,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 55.022,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 55.022,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 151,
@@ -1439,9 +1925,12 @@
       "uniprot_position": 171,
       "residue_name": "GLN",
       "isolated_sasa_A2": 60.231,
-      "complex_sasa_A2": 60.231,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 60.231,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 60.231,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 152,
@@ -1449,9 +1938,12 @@
       "uniprot_position": 172,
       "residue_name": "GLU",
       "isolated_sasa_A2": 101.28,
-      "complex_sasa_A2": 101.28,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 101.28,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 101.28,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 153,
@@ -1459,9 +1951,12 @@
       "uniprot_position": 173,
       "residue_name": "LYS",
       "isolated_sasa_A2": 90.172,
-      "complex_sasa_A2": 90.172,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 90.172,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 90.172,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 154,
@@ -1469,9 +1964,12 @@
       "uniprot_position": 174,
       "residue_name": "ASP",
       "isolated_sasa_A2": 50.856,
-      "complex_sasa_A2": 50.856,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 50.856,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 50.856,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 155,
@@ -1479,9 +1977,12 @@
       "uniprot_position": 175,
       "residue_name": "GLU",
       "isolated_sasa_A2": 154.741,
-      "complex_sasa_A2": 154.741,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 154.741,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 154.741,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 156,
@@ -1489,29 +1990,38 @@
       "uniprot_position": 176,
       "residue_name": "ASN",
       "isolated_sasa_A2": 81.565,
-      "complex_sasa_A2": 81.565,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 81.565,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 81.565,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 157,
       "insertion_code": "",
       "uniprot_position": 177,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 92.718,
-      "complex_sasa_A2": 92.718,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 108.417,
+      "protein_complex_sasa_A2": 108.417,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 108.417,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 158,
       "insertion_code": "",
       "uniprot_position": 178,
       "residue_name": "TRP",
-      "isolated_sasa_A2": 52.961,
-      "complex_sasa_A2": 52.961,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 70.988,
+      "protein_complex_sasa_A2": 70.988,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 70.988,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 159,
@@ -1519,89 +2029,116 @@
       "uniprot_position": 179,
       "residue_name": "THR",
       "isolated_sasa_A2": 66.484,
-      "complex_sasa_A2": 66.484,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 66.484,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 66.484,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 160,
       "insertion_code": "",
       "uniprot_position": 180,
       "residue_name": "HIS",
-      "isolated_sasa_A2": 88.211,
-      "complex_sasa_A2": 88.211,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 97.899,
+      "protein_complex_sasa_A2": 97.899,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 97.899,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 161,
       "insertion_code": "",
       "uniprot_position": 181,
       "residue_name": "VAL",
-      "isolated_sasa_A2": 35.021,
-      "complex_sasa_A2": 35.021,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 41.059,
+      "protein_complex_sasa_A2": 41.059,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 41.059,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 162,
       "insertion_code": "",
       "uniprot_position": 182,
       "residue_name": "ASN",
-      "isolated_sasa_A2": 74.856,
-      "complex_sasa_A2": 74.856,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 99.194,
+      "protein_complex_sasa_A2": 99.194,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 99.194,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 163,
       "insertion_code": "",
       "uniprot_position": 183,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 9.661,
-      "complex_sasa_A2": 9.661,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 22.945,
+      "protein_complex_sasa_A2": 22.945,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 22.945,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 164,
       "insertion_code": "",
       "uniprot_position": 184,
       "residue_name": "SER",
-      "isolated_sasa_A2": 50.803,
-      "complex_sasa_A2": 50.803,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 87.821,
+      "protein_complex_sasa_A2": 87.821,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 87.821,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 165,
       "insertion_code": "",
       "uniprot_position": 185,
       "residue_name": "SER",
-      "isolated_sasa_A2": 48.151,
-      "complex_sasa_A2": 48.151,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 58.225,
+      "protein_complex_sasa_A2": 58.225,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 58.225,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 166,
       "insertion_code": "",
       "uniprot_position": 186,
       "residue_name": "THR",
-      "isolated_sasa_A2": 36.632,
-      "complex_sasa_A2": 36.632,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 39.047,
+      "protein_complex_sasa_A2": 39.047,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 39.047,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 167,
       "insertion_code": "",
       "uniprot_position": 187,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 109.534,
-      "complex_sasa_A2": 109.534,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 129.675,
+      "protein_complex_sasa_A2": 129.675,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 129.675,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 168,
@@ -1609,99 +2146,129 @@
       "uniprot_position": 188,
       "residue_name": "LEU",
       "isolated_sasa_A2": 26.568,
-      "complex_sasa_A2": 26.568,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 26.568,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 26.568,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 169,
       "insertion_code": "",
       "uniprot_position": 189,
       "residue_name": "THR",
-      "isolated_sasa_A2": 60.148,
-      "complex_sasa_A2": 60.148,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 66.577,
+      "protein_complex_sasa_A2": 66.577,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 66.577,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 170,
       "insertion_code": "",
       "uniprot_position": 190,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 3.623,
-      "complex_sasa_A2": 3.623,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 8.453,
+      "protein_complex_sasa_A2": 8.453,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 8.453,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 171,
       "insertion_code": "",
       "uniprot_position": 191,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 41.059,
-      "complex_sasa_A2": 41.059,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 68.151,
+      "protein_complex_sasa_A2": 68.151,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 68.151,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 172,
       "insertion_code": "",
       "uniprot_position": 192,
       "residue_name": "GLN",
-      "isolated_sasa_A2": 11.259,
-      "complex_sasa_A2": 11.259,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 22.607,
+      "protein_complex_sasa_A2": 22.607,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 22.607,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 173,
       "insertion_code": "",
       "uniprot_position": 193,
       "residue_name": "ARG",
-      "isolated_sasa_A2": 141.255,
-      "complex_sasa_A2": 141.255,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 193.274,
+      "protein_complex_sasa_A2": 193.274,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 193.274,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 174,
       "insertion_code": "",
       "uniprot_position": 194,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 116.671,
-      "complex_sasa_A2": 116.671,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 147.613,
+      "protein_complex_sasa_A2": 147.613,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 147.613,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 175,
       "insertion_code": "",
       "uniprot_position": 195,
       "residue_name": "LEU",
-      "isolated_sasa_A2": 16.617,
-      "complex_sasa_A2": 16.617,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 19.831,
+      "protein_complex_sasa_A2": 19.831,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 19.831,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 176,
       "insertion_code": "",
       "uniprot_position": 196,
       "residue_name": "GLN",
-      "isolated_sasa_A2": 94.569,
-      "complex_sasa_A2": 94.569,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 95.641,
+      "protein_complex_sasa_A2": 95.641,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 95.641,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 177,
       "insertion_code": "",
       "uniprot_position": 197,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 56.06,
-      "complex_sasa_A2": 56.06,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 59.683,
+      "protein_complex_sasa_A2": 59.683,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 59.683,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 178,
@@ -1709,9 +2276,12 @@
       "uniprot_position": 198,
       "residue_name": "ALA",
       "isolated_sasa_A2": 44.783,
-      "complex_sasa_A2": 44.783,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 44.783,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 44.783,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 179,
@@ -1719,9 +2289,12 @@
       "uniprot_position": 199,
       "residue_name": "ALA",
       "isolated_sasa_A2": 10.869,
-      "complex_sasa_A2": 10.869,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 10.869,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 10.869,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 180,
@@ -1729,9 +2302,12 @@
       "uniprot_position": 200,
       "residue_name": "MET",
       "isolated_sasa_A2": 55.938,
-      "complex_sasa_A2": 55.938,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 55.938,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 55.938,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 181,
@@ -1739,9 +2315,12 @@
       "uniprot_position": 201,
       "residue_name": "TYR",
       "isolated_sasa_A2": 14.746,
-      "complex_sasa_A2": 14.746,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 14.746,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 14.746,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 182,
@@ -1749,9 +2328,12 @@
       "uniprot_position": 202,
       "residue_name": "GLU",
       "isolated_sasa_A2": 15.0,
-      "complex_sasa_A2": 15.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 15.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 15.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 183,
@@ -1759,19 +2341,25 @@
       "uniprot_position": 203,
       "residue_name": "ILE",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 184,
       "insertion_code": "",
       "uniprot_position": 204,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 24.287,
-      "complex_sasa_A2": 24.287,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 36.659,
+      "protein_complex_sasa_A2": 36.659,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 36.659,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 185,
@@ -1779,9 +2367,12 @@
       "uniprot_position": 205,
       "residue_name": "VAL",
       "isolated_sasa_A2": 1.208,
-      "complex_sasa_A2": 1.208,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 1.208,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 1.208,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 186,
@@ -1789,9 +2380,12 @@
       "uniprot_position": 206,
       "residue_name": "ARG",
       "isolated_sasa_A2": 49.211,
-      "complex_sasa_A2": 49.211,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 49.211,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 49.211,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 187,
@@ -1799,29 +2393,38 @@
       "uniprot_position": 207,
       "residue_name": "SER",
       "isolated_sasa_A2": 0.0,
-      "complex_sasa_A2": 0.0,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": null
+      "protein_complex_sasa_A2": 0.0,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 0.0,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": null
     },
     {
       "pdb_residue_number": 188,
       "insertion_code": "",
       "uniprot_position": 208,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 24.153,
-      "complex_sasa_A2": 24.153,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 30.191,
+      "protein_complex_sasa_A2": 30.191,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 30.191,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 189,
       "insertion_code": "",
       "uniprot_position": 209,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 7.5,
-      "complex_sasa_A2": 7.5,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 13.929,
+      "protein_complex_sasa_A2": 13.929,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 13.929,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 190,
@@ -1829,129 +2432,168 @@
       "uniprot_position": 210,
       "residue_name": "ASP",
       "isolated_sasa_A2": 84.255,
-      "complex_sasa_A2": 84.255,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 84.255,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 84.255,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 194,
       "insertion_code": "",
       "uniprot_position": 214,
       "residue_name": "LYS",
-      "isolated_sasa_A2": 115.061,
-      "complex_sasa_A2": 115.061,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 125.929,
+      "protein_complex_sasa_A2": 125.929,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 125.929,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 195,
       "insertion_code": "",
       "uniprot_position": 215,
       "residue_name": "GLY",
-      "isolated_sasa_A2": 16.072,
-      "complex_sasa_A2": 16.072,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 27.946,
+      "protein_complex_sasa_A2": 27.946,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 27.946,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 196,
       "insertion_code": "",
       "uniprot_position": 216,
       "residue_name": "PHE",
-      "isolated_sasa_A2": 55.551,
-      "complex_sasa_A2": 55.551,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 92.987,
+      "protein_complex_sasa_A2": 92.987,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 92.987,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 197,
       "insertion_code": "",
       "uniprot_position": 217,
       "residue_name": "TRP",
-      "isolated_sasa_A2": 43.951,
-      "complex_sasa_A2": 43.951,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 72.847,
+      "protein_complex_sasa_A2": 72.847,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 72.847,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 198,
       "insertion_code": "",
       "uniprot_position": 218,
       "residue_name": "SER",
-      "isolated_sasa_A2": 7.5,
-      "complex_sasa_A2": 7.5,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 8.572,
+      "protein_complex_sasa_A2": 8.572,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 8.572,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 199,
       "insertion_code": "",
       "uniprot_position": 219,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 80.922,
-      "complex_sasa_A2": 80.922,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 112.869,
+      "protein_complex_sasa_A2": 112.869,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 112.869,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 200,
       "insertion_code": "",
       "uniprot_position": 220,
       "residue_name": "TRP",
-      "isolated_sasa_A2": 64.279,
-      "complex_sasa_A2": 64.279,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 89.621,
+      "protein_complex_sasa_A2": 89.621,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 89.621,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 201,
       "insertion_code": "",
       "uniprot_position": 221,
       "residue_name": "SER",
-      "isolated_sasa_A2": 4.558,
-      "complex_sasa_A2": 4.558,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 9.915,
+      "protein_complex_sasa_A2": 9.915,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 9.915,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 202,
       "insertion_code": "",
       "uniprot_position": 222,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 48.305,
-      "complex_sasa_A2": 48.305,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 98.639,
+      "protein_complex_sasa_A2": 98.639,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 98.639,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 203,
       "insertion_code": "",
       "uniprot_position": 223,
       "residue_name": "SER",
-      "isolated_sasa_A2": 18.215,
-      "complex_sasa_A2": 18.215,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 47.045,
+      "protein_complex_sasa_A2": 47.045,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 47.045,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 204,
       "insertion_code": "",
       "uniprot_position": 224,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 45.836,
-      "complex_sasa_A2": 45.836,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 65.158,
+      "protein_complex_sasa_A2": 65.158,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 65.158,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 205,
       "insertion_code": "",
       "uniprot_position": 225,
       "residue_name": "TYR",
-      "isolated_sasa_A2": 80.976,
-      "complex_sasa_A2": 80.976,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 119.65,
+      "protein_complex_sasa_A2": 119.65,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 119.65,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 206,
@@ -1959,9 +2601,12 @@
       "uniprot_position": 226,
       "residue_name": "PHE",
       "isolated_sasa_A2": 15.699,
-      "complex_sasa_A2": 15.699,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 15.699,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 15.699,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 207,
@@ -1969,49 +2614,64 @@
       "uniprot_position": 227,
       "residue_name": "ARG",
       "isolated_sasa_A2": 151.024,
-      "complex_sasa_A2": 151.024,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 151.024,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 151.024,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 208,
       "insertion_code": "",
       "uniprot_position": 228,
       "residue_name": "THR",
-      "isolated_sasa_A2": 6.565,
-      "complex_sasa_A2": 6.565,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 10.188,
+      "protein_complex_sasa_A2": 10.188,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 10.188,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 209,
       "insertion_code": "",
       "uniprot_position": 229,
       "residue_name": "PRO",
-      "isolated_sasa_A2": 35.021,
-      "complex_sasa_A2": 35.021,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 39.716,
+      "protein_complex_sasa_A2": 39.716,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 39.716,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 210,
       "insertion_code": "",
       "uniprot_position": 230,
       "residue_name": "GLU",
-      "isolated_sasa_A2": 143.393,
-      "complex_sasa_A2": 143.393,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 151.965,
+      "protein_complex_sasa_A2": 151.965,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 151.965,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 211,
       "insertion_code": "",
       "uniprot_position": 231,
       "residue_name": "ILE",
-      "isolated_sasa_A2": 109.086,
-      "complex_sasa_A2": 109.086,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "isolated_sasa_A2": 111.501,
+      "protein_complex_sasa_A2": 111.501,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 111.501,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     },
     {
       "pdb_residue_number": 212,
@@ -2019,9 +2679,12 @@
       "uniprot_position": 232,
       "residue_name": "ASN",
       "isolated_sasa_A2": 208.414,
-      "complex_sasa_A2": 208.414,
-      "delta_sasa_A2": 0.0,
-      "buried_fraction": 0.0
+      "protein_complex_sasa_A2": 208.414,
+      "protein_delta_sasa_A2": 0.0,
+      "glycan_context_sasa_A2": 208.414,
+      "glycan_context_delta_sasa_A2": 0.0,
+      "glycan_occlusion_A2": 0.0,
+      "protein_buried_fraction": 0.0
     }
   ]
 }
