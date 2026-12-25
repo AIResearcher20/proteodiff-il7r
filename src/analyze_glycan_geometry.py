@@ -1,3 +1,4 @@
+
 import json
 import logging
 from pathlib import Path
@@ -6,16 +7,23 @@ import gemmi
 import numpy as np
 import pandas as pd
 
+
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / "configs" / "targets.json"
 INPUT_DIR = ROOT / "data" / "input"
 OUTPUT_DIR = ROOT / "results" / "glycan_analysis"
 
 GLYCAN_NAMES = {
-    "NAG", "NGA", "FUC", "MAN", "BMA", "GAL", "GLC", "NDG"
+    "NAG", "NGA", "FUC", "MAN",
+    "BMA", "GAL", "GLC", "NDG"
 }
 
-logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
+WATER_NAMES = {"HOH", "WAT"}
+
+logging.basicConfig(
+    level=logging.INFO,
+    format="%(levelname)s: %(message)s"
+)
 
 
 def load_config():
@@ -25,21 +33,71 @@ def load_config():
 
 def read_structure(pdb_id):
     path = INPUT_DIR / f"{pdb_id}.cif"
+
     if not path.exists():
-        raise FileNotFoundError(f"Missing structure file: {path}")
-    return gemmi.read_structure(str(path))
+        raise FileNotFoundError(
+            f"Structure file not found: {path}"
+        )
+
+    structure = gemmi.read_structure(str(path))
+
+    if len(structure) == 0:
+        raise ValueError(f"No model found in {pdb_id}")
+
+    return structure
 
 
-def is_hydrogen(atom):
-    element = atom.element.name.upper()
-    return element in {"H", "D"}
+def is_heavy_atom(atom):
+    return atom.element.name.upper() not in {"H", "D"}
 
 
-def heavy_atoms(residue):
-    return [
-        atom for atom in residue
-        if not is_hydrogen(atom)
-    ]
+def selected_atoms(residue):
+    """
+    Return heavy atoms, excluding zero-occupancy atoms.
+    For alternate conformations, retain the highest-occupancy
+    atom for each atom name.
+    """
+
+    candidates = {}
+
+    for atom in residue:
+        if not is_heavy_atom(atom):
+            continue
+
+        if atom.occ <= 0:
+            continue
+
+        name = atom.name.strip()
+
+        if (
+            name not in candidates
+            or atom.occ > candidates[name].occ
+        ):
+            candidates[name] = atom
+
+    return list(candidates.values())
+
+
+def atom_coordinates(atoms):
+    return np.asarray(
+        [
+            [atom.pos.x, atom.pos.y, atom.pos.z]
+            for atom in atoms
+        ],
+        dtype=float
+    )
+
+
+def calculate_distance_matrix(atoms_a, atoms_b):
+    coordinates_a = atom_coordinates(atoms_a)
+    coordinates_b = atom_coordinates(atoms_b)
+
+    difference = (
+        coordinates_a[:, None, :]
+        - coordinates_b[None, :, :]
+    )
+
+    return np.linalg.norm(difference, axis=2)
 
 
 def residue_identifier(residue):
@@ -50,84 +108,69 @@ def residue_identifier(residue):
     }
 
 
-def find_residue(model, chain_id, residue_number, residue_name):
-    chain = model.find_chain(chain_id)
-    if chain is None:
-        raise ValueError(f"Chain {chain_id} not found")
-
-    matches = [
-        residue for residue in chain
-        if residue.seqid.num == residue_number
-        and residue.name == residue_name
-    ]
-
-    if len(matches) != 1:
-        raise ValueError(
-            f"Expected one {residue_name} residue at "
-            f"{chain_id}:{residue_number}; found {len(matches)}"
-        )
-
-    return matches[0]
-
-
-def distance_matrix(atoms_a, atoms_b):
-    coords_a = np.array(
-        [[a.pos.x, a.pos.y, a.pos.z] for a in atoms_a],
-        dtype=float
-    )
-    coords_b = np.array(
-        [[a.pos.x, a.pos.y, a.pos.z] for a in atoms_b],
-        dtype=float
-    )
-
-    differences = coords_a[:, None, :] - coords_b[None, :, :]
-    return np.sqrt(np.sum(differences ** 2, axis=2))
-
-
-def atom_pair_records(pdb_id, model, target_chain_id):
+def collect_atom_pair_records(
+    pdb_id,
+    model,
+    target_chain_id
+):
     records = []
 
     target_chain = model.find_chain(target_chain_id)
+
     if target_chain is None:
-        raise ValueError(f"Target chain {target_chain_id} not found")
+        raise ValueError(
+            f"Target chain {target_chain_id} "
+            f"not found in {pdb_id}"
+        )
 
     target_residues = [
-        residue for residue in target_chain
+        residue
+        for residue in target_chain
         if residue.name not in GLYCAN_NAMES
-        and residue.name not in {"HOH", "WAT"}
-        and heavy_atoms(residue)
+        and residue.name not in WATER_NAMES
+        and selected_atoms(residue)
     ]
 
-    for chain in model:
-        for glycan in chain:
+    for glycan_chain in model:
+        for glycan in glycan_chain:
+
             if glycan.name not in GLYCAN_NAMES:
                 continue
 
-            glycan_atoms = heavy_atoms(glycan)
+            glycan_atoms = selected_atoms(glycan)
+
             if not glycan_atoms:
                 continue
 
             for target in target_residues:
-                target_atoms = heavy_atoms(target)
+
+                target_atoms = selected_atoms(target)
+
                 if not target_atoms:
                     continue
 
-                distances = distance_matrix(
+                distances = calculate_distance_matrix(
                     glycan_atoms,
                     target_atoms
                 )
 
                 for i, glycan_atom in enumerate(glycan_atoms):
                     for j, target_atom in enumerate(target_atoms):
+
                         records.append({
                             "pdb_id": pdb_id,
-                            "glycan_chain": chain.name,
+                            "glycan_chain": glycan_chain.name,
                             "glycan_name": glycan.name,
                             "glycan_pdb_residue": glycan.seqid.num,
+                            "glycan_insertion_code": (
+                                glycan.seqid.icode.strip()
+                            ),
                             "glycan_atom": glycan_atom.name,
                             "target_chain": target_chain_id,
                             "target_pdb_residue": target.seqid.num,
-                            "target_insertion_code": target.seqid.icode.strip(),
+                            "target_insertion_code": (
+                                target.seqid.icode.strip()
+                            ),
                             "target_residue_name": target.name,
                             "target_atom": target_atom.name,
                             "distance_A": float(distances[i, j]),
@@ -136,171 +179,159 @@ def atom_pair_records(pdb_id, model, target_chain_id):
     return records
 
 
-def local_atom_distances(reference_atom, residue):
-    records = []
+def summarize_atom_pairs(records):
+    if not records:
+        return {
+            "atom_pair_count": 0,
+            "minimum_distance_A": None,
+            "closest_atom_pair": None,
+        }
 
-    for atom in heavy_atoms(residue):
-        dx = reference_atom.pos.x - atom.pos.x
-        dy = reference_atom.pos.y - atom.pos.y
-        dz = reference_atom.pos.z - atom.pos.z
-        distance = float(np.sqrt(dx * dx + dy * dy + dz * dz))
+    df = pd.DataFrame(records)
 
-        records.append({
-            "atom": atom.name,
-            "distance_A": distance,
-        })
-
-    return sorted(records, key=lambda item: item["distance_A"])
-
-
-def angle_degrees(atom_a, atom_b, atom_c):
-    """
-    Calculate angle A-B-C in degrees.
-    """
-    a = np.array([atom_a.pos.x, atom_a.pos.y, atom_a.pos.z])
-    b = np.array([atom_b.pos.x, atom_b.pos.y, atom_b.pos.z])
-    c = np.array([atom_c.pos.x, atom_c.pos.y, atom_c.pos.z])
-
-    vector_1 = a - b
-    vector_2 = c - b
-
-    denominator = np.linalg.norm(vector_1) * np.linalg.norm(vector_2)
-
-    if denominator == 0:
-        return None
-
-    cosine = np.dot(vector_1, vector_2) / denominator
-    cosine = np.clip(cosine, -1.0, 1.0)
-
-    return float(np.degrees(np.arccos(cosine)))
-
-
-def specific_3up1_geometry(model):
-    """
-    Inspect the reported close contact:
-    NAG C1, chain C, residue 1
-    ASN ND2, chain A, residue 131
-
-    This is a geometric assessment, not proof of covalent glycosylation.
-    """
-
-    nag = find_residue(model, "C", 1, "NAG")
-    asn = find_residue(model, "A", 131, "ASN")
-
-    nag_c1 = nag.find_atom("C1", "*")
-    asn_nd2 = asn.find_atom("ND2", "*")
-
-    if nag_c1 is None or asn_nd2 is None:
-        raise ValueError("Required NAG C1 or ASN ND2 atom was not found")
-
-    dx = nag_c1.pos.x - asn_nd2.pos.x
-    dy = nag_c1.pos.y - asn_nd2.pos.y
-    dz = nag_c1.pos.z - asn_nd2.pos.z
-
-    c1_nd2_distance = float(np.sqrt(dx * dx + dy * dy + dz * dz))
-
-    nag_o5 = nag.find_atom("O5", "*")
-    nag_c2 = nag.find_atom("C2", "*")
-    asn_cg = asn.find_atom("CG", "*")
-
-    angles = {}
-
-    if nag_o5 is not None:
-        angles["O5_C1_ND2_deg"] = angle_degrees(
-            nag_o5, nag_c1, asn_nd2
-        )
-
-    if nag_c2 is not None:
-        angles["C2_C1_ND2_deg"] = angle_degrees(
-            nag_c2, nag_c1, asn_nd2
-        )
-
-    if asn_cg is not None:
-        angles["C1_ND2_CG_deg"] = angle_degrees(
-            nag_c1, asn_nd2, asn_cg
-        )
+    closest = df.loc[df["distance_A"].idxmin()]
 
     return {
-        "description": (
-            "Geometric assessment of NAG C1 and ASN ND2 proximity "
-            "in PDB 3UP1."
+        "atom_pair_count": int(len(df)),
+        "minimum_distance_A": float(
+            closest["distance_A"]
         ),
-        "glycan": {
-            "chain": "C",
-            "residue_name": "NAG",
-            "residue_number": 1,
-            "atom": "C1",
-            "occupancy": nag_c1.occ,
-            "altloc": str(nag_c1.altloc),
+        "closest_atom_pair": {
+            "glycan_chain": str(closest["glycan_chain"]),
+            "glycan_name": str(closest["glycan_name"]),
+            "glycan_pdb_residue": str(
+                closest["glycan_pdb_residue"]
+            ),
+            "glycan_atom": str(closest["glycan_atom"]),
+            "target_chain": str(closest["target_chain"]),
+            "target_pdb_residue": str(
+                closest["target_pdb_residue"]
+            ),
+            "target_residue_name": str(
+                closest["target_residue_name"]
+            ),
+            "target_atom": str(closest["target_atom"]),
         },
-        "target": {
-            "chain": "A",
-            "residue_name": "ASN",
-            "residue_number": 131,
-            "uniprot_position": 151,
-            "atom": "ND2",
-            "occupancy": asn_nd2.occ,
-            "altloc": str(asn_nd2.altloc),
-        },
-        "C1_ND2_distance_A": c1_nd2_distance,
-        "NAG_local_geometry": local_atom_distances(nag_c1, nag),
-        "ASN_local_geometry": local_atom_distances(asn_nd2, asn),
-        "angles_deg": angles,
-        "interpretation": (
-            "A short spatial distance is observed. This measurement "
-            "alone does not establish a covalent glycan-protein bond. "
-            "The deposited struct_conn records must be examined "
-            "independently."
-        ),
     }
 
 
+def summarize_residue_geometry(records):
+    if not records:
+        return []
+
+    df = pd.DataFrame(records)
+
+    group_columns = [
+        "glycan_chain",
+        "glycan_name",
+        "glycan_pdb_residue",
+        "target_chain",
+        "target_pdb_residue",
+        "target_residue_name",
+    ]
+
+    ordered = df.sort_values("distance_A")
+
+    closest = (
+        ordered
+        .drop_duplicates(subset=group_columns)
+        .copy()
+    )
+
+    return [
+        {
+            **{
+                key: (
+                    int(row[key])
+                    if key in {
+                        "glycan_pdb_residue",
+                        "target_pdb_residue"
+                    }
+                    else str(row[key])
+                )
+                for key in group_columns
+            },
+            "closest_glycan_atom": str(row["glycan_atom"]),
+            "closest_target_atom": str(row["target_atom"]),
+            "minimum_distance_A": float(row["distance_A"]),
+        }
+        for _, row in closest.iterrows()
+    ]
+
+
 def analyze_structure(structure_config):
-    pdb_id = structure_config["pdb_id"]
+    pdb_id = structure_config["pdb_id"].upper()
     target_chain_id = structure_config["chain_id"]
 
     structure = read_structure(pdb_id)
-    if len(structure) == 0:
-        raise ValueError(f"No model found in {pdb_id}")
-
     model = structure[0]
 
-    records = atom_pair_records(
+    records = collect_atom_pair_records(
         pdb_id,
         model,
         target_chain_id
     )
 
-    atom_pairs_path = OUTPUT_DIR / f"{pdb_id}_atom_pairs.csv"
-    pd.DataFrame(records).to_csv(atom_pairs_path, index=False)
+    atom_pairs_path = (
+        OUTPUT_DIR / f"{pdb_id}_atom_pairs.csv"
+    )
+
+    pd.DataFrame(records).to_csv(
+        atom_pairs_path,
+        index=False
+    )
 
     summary = {
         "pdb_id": pdb_id,
         "target_chain": target_chain_id,
-        "atom_pair_count": len(records),
-        "method": "Minimum heavy-atom Euclidean distances",
+        "method": (
+            "Pairwise Euclidean distances between selected "
+            "heavy atoms in glycan residues and target-chain "
+            "protein residues."
+        ),
+        "alternate_location_policy": (
+            "For each atom name, retain the positive-occupancy "
+            "conformer with the highest occupancy."
+        ),
+        "distance_summary": summarize_atom_pairs(records),
+        "residue_level_geometry": summarize_residue_geometry(
+            records
+        ),
         "atom_pairs_file": atom_pairs_path.name,
+        "interpretation_note": (
+            "Spatial proximity does not independently establish "
+            "covalent attachment, glycosylation status, or "
+            "biological interaction."
+        ),
     }
 
-    if pdb_id.upper() == "3UP1":
-        summary["specific_NAG_ASN_geometry"] = (
-            specific_3up1_geometry(model)
+    output_path = (
+        OUTPUT_DIR / f"{pdb_id}_glycan_geometry.json"
+    )
+
+    with output_path.open(
+        "w",
+        encoding="utf-8"
+    ) as handle:
+        json.dump(
+            summary,
+            handle,
+            indent=2,
+            ensure_ascii=False
         )
 
-    json_path = OUTPUT_DIR / f"{pdb_id}_glycan_geometry.json"
-
-    with json_path.open("w", encoding="utf-8") as handle:
-        json.dump(summary, handle, indent=2, ensure_ascii=False)
-
     logging.info(
-        "%s: exported %d atom-pair distances",
+        "%s: generated %d atom-pair records",
         pdb_id,
         len(records)
     )
 
 
 def main():
-    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+    OUTPUT_DIR.mkdir(
+        parents=True,
+        exist_ok=True
+    )
 
     config = load_config()
 
