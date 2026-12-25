@@ -1,4 +1,3 @@
-
 name: ProteoDiff Structure Analysis
 
 on:
@@ -66,9 +65,21 @@ jobs:
         run: |
           python src/compare_interfaces.py
 
-      - name: Analyze glycan links and spatial distances
+      - name: Analyze glycan inventory and spatial distances
         run: |
-          python src/analyze_glycan_links.py
+          python src/analyze_glycans.py
+
+      - name: Extract mmCIF structural connections
+        run: |
+          python src/extract_struct_connections.py
+
+      - name: Analyze glycan atom-pair geometry
+        run: |
+          python src/analyze_glycan_geometry.py
+
+      - name: Summarize glycan analysis
+        run: |
+          python src/summarize_glycan_analysis.py
 
       - name: Compile source files
         run: |
