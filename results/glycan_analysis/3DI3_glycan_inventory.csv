@@ -1,0 +1,7 @@
+chain,residue_name,pdb_residue_number,insertion_code,atom_count,atoms
+C,NAG,1,,14,"C1,C2,C3,C4,C5,C6,C7,C8,N2,O3,O4,O5,O6,O7"
+C,NAG,2,,14,"C1,C2,C3,C4,C5,C6,C7,C8,N2,O3,O4,O5,O6,O7"
+D,NAG,1,,14,"C1,C2,C3,C4,C5,C6,C7,C8,N2,O3,O4,O5,O6,O7"
+D,NAG,2,,14,"C1,C2,C3,C4,C5,C6,C7,C8,N2,O3,O4,O5,O6,O7"
+E,NAG,1,,14,"C1,C2,C3,C4,C5,C6,C7,C8,N2,O3,O4,O5,O6,O7"
+E,NAG,2,,13,"C1,C2,C3,C4,C5,C6,C7,C8,O3,O4,O5,O6,O7"

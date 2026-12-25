@@ -1,0 +1,11 @@
+{
+  "pdb_id": "3UP1",
+  "total_struct_conn_records": 9,
+  "glycan_related_connection_records": 3,
+  "asn_glycan_connection_records": 0,
+  "connection_type_counts": {
+    "DISULF": 6,
+    "COVALE": 3
+  },
+  "interpretation": "Counts are derived from deposited _struct_conn records. Component matching uses both label and auth component identifiers. These records should be interpreted alongside atom-level geometry and chemical component definitions."
+}

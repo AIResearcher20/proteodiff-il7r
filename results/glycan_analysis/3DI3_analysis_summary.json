@@ -1,0 +1,31 @@
+{
+  "pdb_id": "3DI3",
+  "source": "analyze_glycans.py output",
+  "glycan_inventory_count": 0,
+  "distance_record_count": 1158,
+  "data_quality": {
+    "input_record_count": 1158,
+    "valid_record_count": 1158,
+    "missing_distance_count": 0,
+    "missing_target_residue_count": 0,
+    "negative_distance_count": 0
+  },
+  "minimum_observed_distance_A": 1.450027,
+  "closest_glycan_target_pair": {
+    "glycan_chain": "E",
+    "glycan_name": "NAG",
+    "glycan_pdb_residue": "1",
+    "target_chain": "B",
+    "target_pdb_residue": "29",
+    "target_residue_name": "ASN",
+    "minimum_distance_A": 1.450027
+  },
+  "distance_category_counts": {
+    "12_A_or_more": 1054,
+    "8_to_12_A": 64,
+    "4_to_8_A": 32,
+    "2_to_4_A": 5,
+    "0_to_2_A": 3
+  },
+  "interpretation_note": "Distances represent minimum heavy-atom spatial separations. They do not independently establish covalent attachment, glycosylation status, or biological interaction."
+}

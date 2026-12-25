@@ -1,0 +1,8 @@
+glycan_chain,glycan_name,glycan_pdb_residue,glycan_insertion_code,target_chain,closest_target_pdb_residue,target_insertion_code,closest_target_residue_name,minimum_distance_A,distance_category,target_residue_records
+C,NAG,1,,A,131,,ASN,1.713225,0_to_2_A,201
+A,FUC,903,,A,113,,PHE,4.194248,4_to_8_A,201
+C,NAG,2,,A,136,,GLN,4.54382,4_to_8_A,201
+B,NGA,304,,A,80,,LEU,7.640916,4_to_8_A,201
+D,NAG,2,,A,59,,GLU,12.164117,12_A_or_more,201
+D,NAG,1,,A,59,,GLU,14.341881,12_A_or_more,201
+B,FUC,303,,A,59,,GLU,17.112917,12_A_or_more,201

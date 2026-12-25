@@ -1,0 +1,4 @@
+id,conn_type_id,pdbx_leaving_atom_flag,pdbx_dist_value,ptnr1_label_asym_id,ptnr1_label_comp_id,ptnr1_label_seq_id,ptnr1_label_atom_id,ptnr1_label_alt_id,ptnr1_label_ins_code,ptnr1_auth_asym_id,ptnr1_auth_comp_id,ptnr1_auth_seq_id,ptnr1_auth_atom_id,ptnr1_auth_alt_id,ptnr1_auth_ins_code,ptnr1_symmetry,ptnr2_label_asym_id,ptnr2_label_comp_id,ptnr2_label_seq_id,ptnr2_label_atom_id,ptnr2_label_alt_id,ptnr2_label_ins_code,ptnr2_auth_asym_id,ptnr2_auth_comp_id,ptnr2_auth_seq_id,ptnr2_auth_atom_id,ptnr2_auth_alt_id,ptnr2_auth_ins_code,ptnr2_symmetry
+covale1,covale,one,1.451,B,SER,137,OG,,,B,SER,133,,,,1_555,J,NGA,.,C1,,,B,NGA,304,,,,1_555
+covale2,covale,both,1.454,C,NAG,.,O4,,,C,NAG,1,,,,1_555,C,NAG,.,C1,,,C,NAG,2,,,,1_555
+covale3,covale,both,1.446,D,NAG,.,O4,,,D,NAG,1,,,,1_555,D,NAG,.,C1,,,D,NAG,2,,,,1_555

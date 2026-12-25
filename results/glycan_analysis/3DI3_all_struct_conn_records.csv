@@ -1,0 +1,12 @@
+id,conn_type_id,pdbx_leaving_atom_flag,pdbx_dist_value,ptnr1_label_asym_id,ptnr1_label_comp_id,ptnr1_label_seq_id,ptnr1_label_atom_id,ptnr1_label_alt_id,ptnr1_label_ins_code,ptnr1_auth_asym_id,ptnr1_auth_comp_id,ptnr1_auth_seq_id,ptnr1_auth_atom_id,ptnr1_auth_alt_id,ptnr1_auth_ins_code,ptnr1_symmetry,ptnr2_label_asym_id,ptnr2_label_comp_id,ptnr2_label_seq_id,ptnr2_label_atom_id,ptnr2_label_alt_id,ptnr2_label_ins_code,ptnr2_auth_asym_id,ptnr2_auth_comp_id,ptnr2_auth_seq_id,ptnr2_auth_atom_id,ptnr2_auth_alt_id,ptnr2_auth_ins_code,ptnr2_symmetry
+disulf1,disulf,?,2.040,A,CYS,36,SG,,,A,CYS,34,,,,1_555,A,CYS,131,SG,,,A,CYS,129,,,,1_555
+disulf2,disulf,?,2.042,A,CYS,49,SG,,,A,CYS,47,,,,1_555,A,CYS,143,SG,,,A,CYS,141,,,,1_555
+disulf3,disulf,?,2.043,B,CYS,26,SG,,,B,CYS,22,,,,1_555,B,CYS,41,SG,,,B,CYS,37,,,,1_555
+disulf4,disulf,?,2.040,B,CYS,58,SG,,,B,CYS,54,,,,1_555,B,CYS,66,SG,,,B,CYS,62,,,,1_555
+disulf5,disulf,?,2.035,B,CYS,92,SG,,,B,CYS,88,,,,1_555,B,CYS,102,SG,,,B,CYS,98,,,,1_555
+covale1,covale,one,1.450,B,ASN,33,ND2,,,B,ASN,29,,,,1_555,E,NAG,.,C1,,,E,NAG,1,,,,1_555
+covale2,covale,one,1.457,B,ASN,49,ND2,,,B,ASN,45,,,,1_555,D,NAG,.,C1,,,D,NAG,1,,,,1_555
+covale3,covale,one,1.450,B,ASN,135,ND2,,,B,ASN,131,,,,1_555,C,NAG,.,C1,,,C,NAG,1,,,,1_555
+covale4,covale,both,1.386,C,NAG,.,O4,,,C,NAG,1,,,,1_555,C,NAG,.,C1,,,C,NAG,2,,,,1_555
+covale5,covale,both,1.391,D,NAG,.,O4,,,D,NAG,1,,,,1_555,D,NAG,.,C1,,,D,NAG,2,,,,1_555
+covale6,covale,both,1.393,E,NAG,.,O4,,,E,NAG,1,,,,1_555,E,NAG,.,C1,,,E,NAG,2,,,,1_555
