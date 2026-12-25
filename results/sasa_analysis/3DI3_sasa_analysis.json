@@ -1,0 +1,1947 @@
+{
+  "pdb_id": "3DI3",
+  "target_chain": "B",
+  "partner_chains": [
+    "A"
+  ],
+  "complex_type": "IL7-bound receptor",
+  "method": "Biopython ShrakeRupley",
+  "probe_radius_A": 1.4,
+  "n_points": 100,
+  "residue_count": 193,
+  "total_isolated_sasa_A2": 10507.668,
+  "total_complex_sasa_A2": 9545.881,
+  "total_delta_sasa_A2": 961.787,
+  "residues": [
+    {
+      "pdb_residue_number": 82,
+      "insertion_code": "",
+      "uniprot_position": 102,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 116.051,
+      "complex_sasa_A2": 10.732,
+      "delta_sasa_A2": 105.318,
+      "buried_fraction": 0.9075
+    },
+    {
+      "pdb_residue_number": 192,
+      "insertion_code": "",
+      "uniprot_position": 212,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 131.951,
+      "complex_sasa_A2": 43.303,
+      "delta_sasa_A2": 88.648,
+      "buried_fraction": 0.6718
+    },
+    {
+      "pdb_residue_number": 139,
+      "insertion_code": "",
+      "uniprot_position": 159,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 101.197,
+      "complex_sasa_A2": 22.11,
+      "delta_sasa_A2": 79.087,
+      "buried_fraction": 0.7815
+    },
+    {
+      "pdb_residue_number": 80,
+      "insertion_code": "",
+      "uniprot_position": 100,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 87.05,
+      "complex_sasa_A2": 12.875,
+      "delta_sasa_A2": 74.174,
+      "buried_fraction": 0.8521
+    },
+    {
+      "pdb_residue_number": 77,
+      "insertion_code": "",
+      "uniprot_position": 97,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 117.646,
+      "complex_sasa_A2": 46.662,
+      "delta_sasa_A2": 70.984,
+      "buried_fraction": 0.6034
+    },
+    {
+      "pdb_residue_number": 58,
+      "insertion_code": "",
+      "uniprot_position": 78,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 79.532,
+      "complex_sasa_A2": 11.786,
+      "delta_sasa_A2": 67.745,
+      "buried_fraction": 0.8518
+    },
+    {
+      "pdb_residue_number": 29,
+      "insertion_code": "",
+      "uniprot_position": 49,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 96.76,
+      "complex_sasa_A2": 38.723,
+      "delta_sasa_A2": 58.037,
+      "buried_fraction": 0.5998
+    },
+    {
+      "pdb_residue_number": 138,
+      "insertion_code": "",
+      "uniprot_position": 158,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 154.306,
+      "complex_sasa_A2": 98.705,
+      "delta_sasa_A2": 55.601,
+      "buried_fraction": 0.3603
+    },
+    {
+      "pdb_residue_number": 45,
+      "insertion_code": "",
+      "uniprot_position": 65,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 130.768,
+      "complex_sasa_A2": 76.481,
+      "delta_sasa_A2": 54.288,
+      "buried_fraction": 0.4151
+    },
+    {
+      "pdb_residue_number": 131,
+      "insertion_code": "",
+      "uniprot_position": 151,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 56.233,
+      "complex_sasa_A2": 5.63,
+      "delta_sasa_A2": 50.603,
+      "buried_fraction": 0.8999
+    },
+    {
+      "pdb_residue_number": 136,
+      "insertion_code": "",
+      "uniprot_position": 156,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 127.733,
+      "complex_sasa_A2": 98.498,
+      "delta_sasa_A2": 29.235,
+      "buried_fraction": 0.2289
+    },
+    {
+      "pdb_residue_number": 48,
+      "insertion_code": "",
+      "uniprot_position": 68,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 66.42,
+      "complex_sasa_A2": 39.329,
+      "delta_sasa_A2": 27.091,
+      "buried_fraction": 0.4079
+    },
+    {
+      "pdb_residue_number": 78,
+      "insertion_code": "",
+      "uniprot_position": 98,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 52.13,
+      "complex_sasa_A2": 26.179,
+      "delta_sasa_A2": 25.951,
+      "buried_fraction": 0.4978
+    },
+    {
+      "pdb_residue_number": 113,
+      "insertion_code": "",
+      "uniprot_position": 133,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 76.081,
+      "complex_sasa_A2": 56.759,
+      "delta_sasa_A2": 19.322,
+      "buried_fraction": 0.254
+    },
+    {
+      "pdb_residue_number": 193,
+      "insertion_code": "",
+      "uniprot_position": 213,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 34.749,
+      "complex_sasa_A2": 16.634,
+      "delta_sasa_A2": 18.114,
+      "buried_fraction": 0.5213
+    },
+    {
+      "pdb_residue_number": 59,
+      "insertion_code": "",
+      "uniprot_position": 79,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 85.828,
+      "complex_sasa_A2": 67.828,
+      "delta_sasa_A2": 18.0,
+      "buried_fraction": 0.2097
+    },
+    {
+      "pdb_residue_number": 83,
+      "insertion_code": "",
+      "uniprot_position": 103,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 37.596,
+      "complex_sasa_A2": 21.601,
+      "delta_sasa_A2": 15.994,
+      "buried_fraction": 0.4254
+    },
+    {
+      "pdb_residue_number": 31,
+      "insertion_code": "",
+      "uniprot_position": 51,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 66.182,
+      "complex_sasa_A2": 53.188,
+      "delta_sasa_A2": 12.994,
+      "buried_fraction": 0.1963
+    },
+    {
+      "pdb_residue_number": 46,
+      "insertion_code": "",
+      "uniprot_position": 66,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 145.358,
+      "complex_sasa_A2": 133.436,
+      "delta_sasa_A2": 11.922,
+      "buried_fraction": 0.082
+    },
+    {
+      "pdb_residue_number": 57,
+      "insertion_code": "",
+      "uniprot_position": 77,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 24.78,
+      "complex_sasa_A2": 14.065,
+      "delta_sasa_A2": 10.715,
+      "buried_fraction": 0.4324
+    },
+    {
+      "pdb_residue_number": 191,
+      "insertion_code": "",
+      "uniprot_position": 211,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 154.567,
+      "complex_sasa_A2": 145.134,
+      "delta_sasa_A2": 9.433,
+      "buried_fraction": 0.061
+    },
+    {
+      "pdb_residue_number": 81,
+      "insertion_code": "",
+      "uniprot_position": 101,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 17.342,
+      "complex_sasa_A2": 8.225,
+      "delta_sasa_A2": 9.116,
+      "buried_fraction": 0.5257
+    },
+    {
+      "pdb_residue_number": 79,
+      "insertion_code": "",
+      "uniprot_position": 99,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 13.402,
+      "complex_sasa_A2": 4.831,
+      "delta_sasa_A2": 8.572,
+      "buried_fraction": 0.6396
+    },
+    {
+      "pdb_residue_number": 44,
+      "insertion_code": "",
+      "uniprot_position": 64,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 81.443,
+      "complex_sasa_A2": 72.99,
+      "delta_sasa_A2": 8.453,
+      "buried_fraction": 0.1038
+    },
+    {
+      "pdb_residue_number": 114,
+      "insertion_code": "",
+      "uniprot_position": 134,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 104.236,
+      "complex_sasa_A2": 96.736,
+      "delta_sasa_A2": 7.5,
+      "buried_fraction": 0.072
+    },
+    {
+      "pdb_residue_number": 91,
+      "insertion_code": "",
+      "uniprot_position": 111,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 45.209,
+      "complex_sasa_A2": 40.379,
+      "delta_sasa_A2": 4.831,
+      "buried_fraction": 0.1068
+    },
+    {
+      "pdb_residue_number": 47,
+      "insertion_code": "",
+      "uniprot_position": 67,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 49.754,
+      "complex_sasa_A2": 45.059,
+      "delta_sasa_A2": 4.694,
+      "buried_fraction": 0.0944
+    },
+    {
+      "pdb_residue_number": 33,
+      "insertion_code": "",
+      "uniprot_position": 53,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 5.582,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 4.374,
+      "buried_fraction": 0.7837
+    },
+    {
+      "pdb_residue_number": 102,
+      "insertion_code": "",
+      "uniprot_position": 122,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 34.327,
+      "complex_sasa_A2": 30.041,
+      "delta_sasa_A2": 4.286,
+      "buried_fraction": 0.1249
+    },
+    {
+      "pdb_residue_number": 32,
+      "insertion_code": "",
+      "uniprot_position": 52,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 32.77,
+      "complex_sasa_A2": 29.556,
+      "delta_sasa_A2": 3.214,
+      "buried_fraction": 0.0981
+    },
+    {
+      "pdb_residue_number": 133,
+      "insertion_code": "",
+      "uniprot_position": 153,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 33.932,
+      "complex_sasa_A2": 31.517,
+      "delta_sasa_A2": 2.415,
+      "buried_fraction": 0.0712
+    },
+    {
+      "pdb_residue_number": 130,
+      "insertion_code": "",
+      "uniprot_position": 150,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 14.496,
+      "complex_sasa_A2": 13.424,
+      "delta_sasa_A2": 1.071,
+      "buried_fraction": 0.0739
+    },
+    {
+      "pdb_residue_number": 17,
+      "insertion_code": "",
+      "uniprot_position": 37,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 133.375,
+      "complex_sasa_A2": 133.375,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 18,
+      "insertion_code": "",
+      "uniprot_position": 38,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 85.38,
+      "complex_sasa_A2": 85.38,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 19,
+      "insertion_code": "",
+      "uniprot_position": 39,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 38.122,
+      "complex_sasa_A2": 38.122,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 20,
+      "insertion_code": "",
+      "uniprot_position": 40,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 11.304,
+      "complex_sasa_A2": 11.304,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 21,
+      "insertion_code": "",
+      "uniprot_position": 41,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 41.16,
+      "complex_sasa_A2": 41.16,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 22,
+      "insertion_code": "",
+      "uniprot_position": 42,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 5.674,
+      "complex_sasa_A2": 5.674,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 23,
+      "insertion_code": "",
+      "uniprot_position": 43,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 51.892,
+      "complex_sasa_A2": 51.892,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 24,
+      "insertion_code": "",
+      "uniprot_position": 44,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 25,
+      "insertion_code": "",
+      "uniprot_position": 45,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 27.214,
+      "complex_sasa_A2": 27.214,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 26,
+      "insertion_code": "",
+      "uniprot_position": 46,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 5.379,
+      "complex_sasa_A2": 5.379,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 27,
+      "insertion_code": "",
+      "uniprot_position": 47,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 15.273,
+      "complex_sasa_A2": 15.273,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 28,
+      "insertion_code": "",
+      "uniprot_position": 48,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 51.892,
+      "complex_sasa_A2": 51.892,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 30,
+      "insertion_code": "",
+      "uniprot_position": 50,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 58.884,
+      "complex_sasa_A2": 58.884,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 34,
+      "insertion_code": "",
+      "uniprot_position": 54,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 10.46,
+      "complex_sasa_A2": 10.46,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 35,
+      "insertion_code": "",
+      "uniprot_position": 55,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 36,
+      "insertion_code": "",
+      "uniprot_position": 56,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 14.746,
+      "complex_sasa_A2": 14.746,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 37,
+      "insertion_code": "",
+      "uniprot_position": 57,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 38,
+      "insertion_code": "",
+      "uniprot_position": 58,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 25.246,
+      "complex_sasa_A2": 25.246,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 39,
+      "insertion_code": "",
+      "uniprot_position": 59,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 51.001,
+      "complex_sasa_A2": 51.001,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 40,
+      "insertion_code": "",
+      "uniprot_position": 60,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 109.497,
+      "complex_sasa_A2": 109.497,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 41,
+      "insertion_code": "",
+      "uniprot_position": 61,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 77.517,
+      "complex_sasa_A2": 77.517,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 42,
+      "insertion_code": "",
+      "uniprot_position": 62,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 123.397,
+      "complex_sasa_A2": 123.397,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 43,
+      "insertion_code": "",
+      "uniprot_position": 63,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 105.576,
+      "complex_sasa_A2": 105.576,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 49,
+      "insertion_code": "",
+      "uniprot_position": 69,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 17.57,
+      "complex_sasa_A2": 17.57,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 50,
+      "insertion_code": "",
+      "uniprot_position": 70,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 103.595,
+      "complex_sasa_A2": 103.595,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 51,
+      "insertion_code": "",
+      "uniprot_position": 71,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 7.522,
+      "complex_sasa_A2": 7.522,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 52,
+      "insertion_code": "",
+      "uniprot_position": 72,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 39.117,
+      "complex_sasa_A2": 39.117,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 53,
+      "insertion_code": "",
+      "uniprot_position": 73,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 54,
+      "insertion_code": "",
+      "uniprot_position": 74,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 28.431,
+      "complex_sasa_A2": 28.431,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 55,
+      "insertion_code": "",
+      "uniprot_position": 75,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 33.357,
+      "complex_sasa_A2": 33.357,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 56,
+      "insertion_code": "",
+      "uniprot_position": 76,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 22.626,
+      "complex_sasa_A2": 22.626,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 60,
+      "insertion_code": "",
+      "uniprot_position": 80,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 53.799,
+      "complex_sasa_A2": 53.799,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 61,
+      "insertion_code": "",
+      "uniprot_position": 81,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 68.928,
+      "complex_sasa_A2": 68.928,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 62,
+      "insertion_code": "",
+      "uniprot_position": 82,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 52.176,
+      "complex_sasa_A2": 52.176,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 63,
+      "insertion_code": "",
+      "uniprot_position": 83,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 30.191,
+      "complex_sasa_A2": 30.191,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 64,
+      "insertion_code": "",
+      "uniprot_position": 84,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 120.663,
+      "complex_sasa_A2": 120.663,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 65,
+      "insertion_code": "",
+      "uniprot_position": 85,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 23.572,
+      "complex_sasa_A2": 23.572,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 66,
+      "insertion_code": "",
+      "uniprot_position": 86,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 131.532,
+      "complex_sasa_A2": 131.532,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 67,
+      "insertion_code": "",
+      "uniprot_position": 87,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 63.925,
+      "complex_sasa_A2": 63.925,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 68,
+      "insertion_code": "",
+      "uniprot_position": 88,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 77.288,
+      "complex_sasa_A2": 77.288,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 69,
+      "insertion_code": "",
+      "uniprot_position": 89,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 190.034,
+      "complex_sasa_A2": 190.034,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 70,
+      "insertion_code": "",
+      "uniprot_position": 90,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 68.663,
+      "complex_sasa_A2": 68.663,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 71,
+      "insertion_code": "",
+      "uniprot_position": 91,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 77.288,
+      "complex_sasa_A2": 77.288,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 72,
+      "insertion_code": "",
+      "uniprot_position": 92,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 14.61,
+      "complex_sasa_A2": 14.61,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 73,
+      "insertion_code": "",
+      "uniprot_position": 93,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 32.606,
+      "complex_sasa_A2": 32.606,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 74,
+      "insertion_code": "",
+      "uniprot_position": 94,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 6.038,
+      "complex_sasa_A2": 6.038,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 75,
+      "insertion_code": "",
+      "uniprot_position": 95,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 95.216,
+      "complex_sasa_A2": 95.216,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 76,
+      "insertion_code": "",
+      "uniprot_position": 96,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 6.973,
+      "complex_sasa_A2": 6.973,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 84,
+      "insertion_code": "",
+      "uniprot_position": 104,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 110.488,
+      "complex_sasa_A2": 110.488,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 85,
+      "insertion_code": "",
+      "uniprot_position": 105,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 2.279,
+      "complex_sasa_A2": 2.279,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 86,
+      "insertion_code": "",
+      "uniprot_position": 106,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 28.755,
+      "complex_sasa_A2": 28.755,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 87,
+      "insertion_code": "",
+      "uniprot_position": 107,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 88,
+      "insertion_code": "",
+      "uniprot_position": 108,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 20.351,
+      "complex_sasa_A2": 20.351,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 89,
+      "insertion_code": "",
+      "uniprot_position": 109,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 90,
+      "insertion_code": "",
+      "uniprot_position": 110,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 57.188,
+      "complex_sasa_A2": 57.188,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 92,
+      "insertion_code": "",
+      "uniprot_position": 112,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 68.575,
+      "complex_sasa_A2": 68.575,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 93,
+      "insertion_code": "",
+      "uniprot_position": 113,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 140.144,
+      "complex_sasa_A2": 140.144,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 94,
+      "insertion_code": "",
+      "uniprot_position": 114,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 52.908,
+      "complex_sasa_A2": 52.908,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 95,
+      "insertion_code": "",
+      "uniprot_position": 115,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 73.138,
+      "complex_sasa_A2": 73.138,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 96,
+      "insertion_code": "",
+      "uniprot_position": 116,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 74.547,
+      "complex_sasa_A2": 74.547,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 97,
+      "insertion_code": "",
+      "uniprot_position": 117,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 33.814,
+      "complex_sasa_A2": 33.814,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 98,
+      "insertion_code": "",
+      "uniprot_position": 118,
+      "residue_name": "CYS",
+      "isolated_sasa_A2": 69.936,
+      "complex_sasa_A2": 69.936,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 99,
+      "insertion_code": "",
+      "uniprot_position": 119,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 80.247,
+      "complex_sasa_A2": 80.247,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 100,
+      "insertion_code": "",
+      "uniprot_position": 120,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 125.616,
+      "complex_sasa_A2": 125.616,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 101,
+      "insertion_code": "",
+      "uniprot_position": 121,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 13.284,
+      "complex_sasa_A2": 13.284,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 103,
+      "insertion_code": "",
+      "uniprot_position": 123,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 7.132,
+      "complex_sasa_A2": 7.132,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 104,
+      "insertion_code": "",
+      "uniprot_position": 124,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 2.143,
+      "complex_sasa_A2": 2.143,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 105,
+      "insertion_code": "",
+      "uniprot_position": 125,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 57.386,
+      "complex_sasa_A2": 57.386,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 106,
+      "insertion_code": "",
+      "uniprot_position": 126,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 14.492,
+      "complex_sasa_A2": 14.492,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 107,
+      "insertion_code": "",
+      "uniprot_position": 127,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 108,
+      "insertion_code": "",
+      "uniprot_position": 128,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 23.513,
+      "complex_sasa_A2": 23.513,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 109,
+      "insertion_code": "",
+      "uniprot_position": 129,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 3.214,
+      "complex_sasa_A2": 3.214,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 110,
+      "insertion_code": "",
+      "uniprot_position": 130,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 51.193,
+      "complex_sasa_A2": 51.193,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 111,
+      "insertion_code": "",
+      "uniprot_position": 131,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 33.819,
+      "complex_sasa_A2": 33.819,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 112,
+      "insertion_code": "",
+      "uniprot_position": 132,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 4.286,
+      "complex_sasa_A2": 4.286,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 115,
+      "insertion_code": "",
+      "uniprot_position": 135,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 29.014,
+      "complex_sasa_A2": 29.014,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 116,
+      "insertion_code": "",
+      "uniprot_position": 136,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 29.492,
+      "complex_sasa_A2": 29.492,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 117,
+      "insertion_code": "",
+      "uniprot_position": 137,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 11.123,
+      "complex_sasa_A2": 11.123,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 118,
+      "insertion_code": "",
+      "uniprot_position": 138,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 77.152,
+      "complex_sasa_A2": 77.152,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 119,
+      "insertion_code": "",
+      "uniprot_position": 139,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 80.173,
+      "complex_sasa_A2": 80.173,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 120,
+      "insertion_code": "",
+      "uniprot_position": 140,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 159.509,
+      "complex_sasa_A2": 159.509,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 121,
+      "insertion_code": "",
+      "uniprot_position": 141,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 79.326,
+      "complex_sasa_A2": 79.326,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 122,
+      "insertion_code": "",
+      "uniprot_position": 142,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 64.68,
+      "complex_sasa_A2": 64.68,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 123,
+      "insertion_code": "",
+      "uniprot_position": 143,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 68.026,
+      "complex_sasa_A2": 68.026,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 124,
+      "insertion_code": "",
+      "uniprot_position": 144,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 70.96,
+      "complex_sasa_A2": 70.96,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 125,
+      "insertion_code": "",
+      "uniprot_position": 145,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 29.066,
+      "complex_sasa_A2": 29.066,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 126,
+      "insertion_code": "",
+      "uniprot_position": 146,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 7.246,
+      "complex_sasa_A2": 7.246,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 127,
+      "insertion_code": "",
+      "uniprot_position": 147,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 32.606,
+      "complex_sasa_A2": 32.606,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 128,
+      "insertion_code": "",
+      "uniprot_position": 148,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 129,
+      "insertion_code": "",
+      "uniprot_position": 149,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 48.796,
+      "complex_sasa_A2": 48.796,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 132,
+      "insertion_code": "",
+      "uniprot_position": 152,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 134,
+      "insertion_code": "",
+      "uniprot_position": 154,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 3.623,
+      "complex_sasa_A2": 3.623,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 135,
+      "insertion_code": "",
+      "uniprot_position": 155,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 101.932,
+      "complex_sasa_A2": 101.932,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 137,
+      "insertion_code": "",
+      "uniprot_position": 157,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 23.653,
+      "complex_sasa_A2": 23.653,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 140,
+      "insertion_code": "",
+      "uniprot_position": 160,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 3.623,
+      "complex_sasa_A2": 3.623,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 141,
+      "insertion_code": "",
+      "uniprot_position": 161,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 88.156,
+      "complex_sasa_A2": 88.156,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 142,
+      "insertion_code": "",
+      "uniprot_position": 162,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 73.872,
+      "complex_sasa_A2": 73.872,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 143,
+      "insertion_code": "",
+      "uniprot_position": 163,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 10.026,
+      "complex_sasa_A2": 10.026,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 144,
+      "insertion_code": "",
+      "uniprot_position": 164,
+      "residue_name": "MET",
+      "isolated_sasa_A2": 48.938,
+      "complex_sasa_A2": 48.938,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 145,
+      "insertion_code": "",
+      "uniprot_position": 165,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 9.956,
+      "complex_sasa_A2": 9.956,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 146,
+      "insertion_code": "",
+      "uniprot_position": 166,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 5.493,
+      "complex_sasa_A2": 5.493,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 147,
+      "insertion_code": "",
+      "uniprot_position": 167,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 148,
+      "insertion_code": "",
+      "uniprot_position": 168,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 149,
+      "insertion_code": "",
+      "uniprot_position": 169,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 26.396,
+      "complex_sasa_A2": 26.396,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 150,
+      "insertion_code": "",
+      "uniprot_position": 170,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 35.315,
+      "complex_sasa_A2": 35.315,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 151,
+      "insertion_code": "",
+      "uniprot_position": 171,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 25.226,
+      "complex_sasa_A2": 25.226,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 152,
+      "insertion_code": "",
+      "uniprot_position": 172,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 109.637,
+      "complex_sasa_A2": 109.637,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 153,
+      "insertion_code": "",
+      "uniprot_position": 173,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 149.777,
+      "complex_sasa_A2": 149.777,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 154,
+      "insertion_code": "",
+      "uniprot_position": 174,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 38.644,
+      "complex_sasa_A2": 38.644,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 155,
+      "insertion_code": "",
+      "uniprot_position": 175,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 128.157,
+      "complex_sasa_A2": 128.157,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 156,
+      "insertion_code": "",
+      "uniprot_position": 176,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 138.627,
+      "complex_sasa_A2": 138.627,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 157,
+      "insertion_code": "",
+      "uniprot_position": 177,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 57.149,
+      "complex_sasa_A2": 57.149,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 158,
+      "insertion_code": "",
+      "uniprot_position": 178,
+      "residue_name": "TRP",
+      "isolated_sasa_A2": 59.776,
+      "complex_sasa_A2": 59.776,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 159,
+      "insertion_code": "",
+      "uniprot_position": 179,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 70.705,
+      "complex_sasa_A2": 70.705,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 160,
+      "insertion_code": "",
+      "uniprot_position": 180,
+      "residue_name": "HIS",
+      "isolated_sasa_A2": 105.51,
+      "complex_sasa_A2": 105.51,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 161,
+      "insertion_code": "",
+      "uniprot_position": 181,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 39.852,
+      "complex_sasa_A2": 39.852,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 162,
+      "insertion_code": "",
+      "uniprot_position": 182,
+      "residue_name": "ASN",
+      "isolated_sasa_A2": 91.501,
+      "complex_sasa_A2": 91.501,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 163,
+      "insertion_code": "",
+      "uniprot_position": 183,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 31.398,
+      "complex_sasa_A2": 31.398,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 164,
+      "insertion_code": "",
+      "uniprot_position": 184,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 86.201,
+      "complex_sasa_A2": 86.201,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 165,
+      "insertion_code": "",
+      "uniprot_position": 185,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 53.917,
+      "complex_sasa_A2": 53.917,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 166,
+      "insertion_code": "",
+      "uniprot_position": 186,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 43.175,
+      "complex_sasa_A2": 43.175,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 167,
+      "insertion_code": "",
+      "uniprot_position": 187,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 113.2,
+      "complex_sasa_A2": 113.2,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 168,
+      "insertion_code": "",
+      "uniprot_position": 188,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 24.153,
+      "complex_sasa_A2": 24.153,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 169,
+      "insertion_code": "",
+      "uniprot_position": 189,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 58.093,
+      "complex_sasa_A2": 58.093,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 170,
+      "insertion_code": "",
+      "uniprot_position": 190,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 18.114,
+      "complex_sasa_A2": 18.114,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 171,
+      "insertion_code": "",
+      "uniprot_position": 191,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 95.403,
+      "complex_sasa_A2": 95.403,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 172,
+      "insertion_code": "",
+      "uniprot_position": 192,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 39.283,
+      "complex_sasa_A2": 39.283,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 173,
+      "insertion_code": "",
+      "uniprot_position": 193,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 96.443,
+      "complex_sasa_A2": 96.443,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 174,
+      "insertion_code": "",
+      "uniprot_position": 194,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 128.22,
+      "complex_sasa_A2": 128.22,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 175,
+      "insertion_code": "",
+      "uniprot_position": 195,
+      "residue_name": "LEU",
+      "isolated_sasa_A2": 12.875,
+      "complex_sasa_A2": 12.875,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 176,
+      "insertion_code": "",
+      "uniprot_position": 196,
+      "residue_name": "GLN",
+      "isolated_sasa_A2": 95.28,
+      "complex_sasa_A2": 95.28,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 177,
+      "insertion_code": "",
+      "uniprot_position": 197,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 88.802,
+      "complex_sasa_A2": 88.802,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 178,
+      "insertion_code": "",
+      "uniprot_position": 198,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 57.658,
+      "complex_sasa_A2": 57.658,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 179,
+      "insertion_code": "",
+      "uniprot_position": 199,
+      "residue_name": "ALA",
+      "isolated_sasa_A2": 12.076,
+      "complex_sasa_A2": 12.076,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 180,
+      "insertion_code": "",
+      "uniprot_position": 200,
+      "residue_name": "MET",
+      "isolated_sasa_A2": 68.272,
+      "complex_sasa_A2": 68.272,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 181,
+      "insertion_code": "",
+      "uniprot_position": 201,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 17.824,
+      "complex_sasa_A2": 17.824,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 182,
+      "insertion_code": "",
+      "uniprot_position": 202,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 19.581,
+      "complex_sasa_A2": 19.581,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 183,
+      "insertion_code": "",
+      "uniprot_position": 203,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 1.208,
+      "complex_sasa_A2": 1.208,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 184,
+      "insertion_code": "",
+      "uniprot_position": 204,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 33.15,
+      "complex_sasa_A2": 33.15,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 185,
+      "insertion_code": "",
+      "uniprot_position": 205,
+      "residue_name": "VAL",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 186,
+      "insertion_code": "",
+      "uniprot_position": 206,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 44.837,
+      "complex_sasa_A2": 44.837,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 187,
+      "insertion_code": "",
+      "uniprot_position": 207,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 188,
+      "insertion_code": "",
+      "uniprot_position": 208,
+      "residue_name": "ILE",
+      "isolated_sasa_A2": 18.114,
+      "complex_sasa_A2": 18.114,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 189,
+      "insertion_code": "",
+      "uniprot_position": 209,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 4.422,
+      "complex_sasa_A2": 4.422,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 190,
+      "insertion_code": "",
+      "uniprot_position": 210,
+      "residue_name": "ASP",
+      "isolated_sasa_A2": 62.303,
+      "complex_sasa_A2": 62.303,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 194,
+      "insertion_code": "",
+      "uniprot_position": 214,
+      "residue_name": "LYS",
+      "isolated_sasa_A2": 48.305,
+      "complex_sasa_A2": 48.305,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 195,
+      "insertion_code": "",
+      "uniprot_position": 215,
+      "residue_name": "GLY",
+      "isolated_sasa_A2": 19.603,
+      "complex_sasa_A2": 19.603,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 196,
+      "insertion_code": "",
+      "uniprot_position": 216,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 92.987,
+      "complex_sasa_A2": 92.987,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 197,
+      "insertion_code": "",
+      "uniprot_position": 217,
+      "residue_name": "TRP",
+      "isolated_sasa_A2": 77.813,
+      "complex_sasa_A2": 77.813,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 198,
+      "insertion_code": "",
+      "uniprot_position": 218,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 199,
+      "insertion_code": "",
+      "uniprot_position": 219,
+      "residue_name": "GLU",
+      "isolated_sasa_A2": 100.38,
+      "complex_sasa_A2": 100.38,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 200,
+      "insertion_code": "",
+      "uniprot_position": 220,
+      "residue_name": "TRP",
+      "isolated_sasa_A2": 70.962,
+      "complex_sasa_A2": 70.962,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 201,
+      "insertion_code": "",
+      "uniprot_position": 221,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 3.214,
+      "complex_sasa_A2": 3.214,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 202,
+      "insertion_code": "",
+      "uniprot_position": 222,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 102.104,
+      "complex_sasa_A2": 102.104,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 203,
+      "insertion_code": "",
+      "uniprot_position": 223,
+      "residue_name": "SER",
+      "isolated_sasa_A2": 55.388,
+      "complex_sasa_A2": 55.388,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 204,
+      "insertion_code": "",
+      "uniprot_position": 224,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 64.768,
+      "complex_sasa_A2": 64.768,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 205,
+      "insertion_code": "",
+      "uniprot_position": 225,
+      "residue_name": "TYR",
+      "isolated_sasa_A2": 129.039,
+      "complex_sasa_A2": 129.039,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 206,
+      "insertion_code": "",
+      "uniprot_position": 226,
+      "residue_name": "PHE",
+      "isolated_sasa_A2": 26.568,
+      "complex_sasa_A2": 26.568,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 207,
+      "insertion_code": "",
+      "uniprot_position": 227,
+      "residue_name": "ARG",
+      "isolated_sasa_A2": 143.549,
+      "complex_sasa_A2": 143.549,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    },
+    {
+      "pdb_residue_number": 208,
+      "insertion_code": "",
+      "uniprot_position": 228,
+      "residue_name": "THR",
+      "isolated_sasa_A2": 0.0,
+      "complex_sasa_A2": 0.0,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": null
+    },
+    {
+      "pdb_residue_number": 209,
+      "insertion_code": "",
+      "uniprot_position": 229,
+      "residue_name": "PRO",
+      "isolated_sasa_A2": 77.665,
+      "complex_sasa_A2": 77.665,
+      "delta_sasa_A2": 0.0,
+      "buried_fraction": 0.0
+    }
+  ]
+}
