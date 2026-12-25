@@ -18,6 +18,17 @@ OUTPUT_DIR = ROOT / "results" / "sasa_analysis"
 PROBE_RADIUS = 1.4
 N_POINTS = 100
 
+# Common carbohydrate residue names found in PDB/mmCIF files.
+# This is a practical recognition list, not a complete CCD dictionary.
+GLYCAN_RESNAMES = {
+    "NAG", "NDG", "NGA", "BMA", "MAN", "FUC",
+    "FUL", "GAL", "GLC", "BGC", "GLA", "SIA",
+    "NAN", "NEU", "A2G", "A3G", "A4G", "A5G",
+    "XYS", "XYP", "RIB", "ARA", "FCA", "GCU",
+    "G6D", "GTR", "IDS", "LBT", "MAL", "TRE",
+    "SUC", "BGC", "GLB", "G6P", "G1P"
+}
+
 PROTEIN_PAIRS = [
     {
         "pdb_id": "3DI3",
@@ -65,7 +76,7 @@ def load_sequence_mapping(pdb_id, chain_id):
 
 def get_residue_mapping(mapping_data):
     """
-    Build PDB residue number -> UniProt position mapping.
+    Build (PDB residue number, insertion code) -> UniProt mapping.
     """
 
     mapping = {}
@@ -73,20 +84,21 @@ def get_residue_mapping(mapping_data):
     for item in mapping_data.get("residue_mapping", []):
         pdb_number = item.get("pdb_residue_number")
         uniprot_position = item.get("uniprot_position")
+        insertion_code = (
+            item.get("insertion_code") or ""
+        ).strip()
 
         if pdb_number is None or uniprot_position is None:
             continue
 
-        mapping[int(pdb_number)] = int(uniprot_position)
+        key = (int(pdb_number), insertion_code)
+
+        mapping[key] = int(uniprot_position)
 
     return mapping
 
 
 def get_standard_residues(chain):
-    """
-    Return standard amino acid residues only.
-    """
-
     return [
         residue
         for residue in chain
@@ -94,12 +106,90 @@ def get_standard_residues(chain):
     ]
 
 
+def is_glycan_residue(residue):
+    """
+    Identify common carbohydrate residues by residue name.
+    """
+
+    return residue.resname.strip().upper() in GLYCAN_RESNAMES
+
+
+def get_glycan_inventory(model):
+    """
+    Report carbohydrate-like residues recognized in the model.
+    """
+
+    glycans = []
+
+    for chain in model:
+        for residue in chain:
+            if not is_glycan_residue(residue):
+                continue
+
+            glycans.append({
+                "chain_id": chain.id,
+                "residue_name": residue.resname.strip(),
+                "residue_number": residue.id[1],
+                "insertion_code": residue.id[2].strip(),
+                "atom_count": len(list(residue.get_atoms())),
+            })
+
+    return glycans
+
+
+def build_filtered_model(
+    original_model,
+    target_chain_id,
+    partner_chains,
+    include_glycans=False,
+):
+    """
+    Create a copy containing:
+      - Standard amino acids from target and partner chains.
+      - Optionally, recognized carbohydrate residues.
+
+    Waters and unrelated non-protein components are excluded.
+    """
+
+    model_copy = copy.deepcopy(original_model)
+
+    allowed_protein_chains = {
+        target_chain_id,
+        *partner_chains,
+    }
+
+    for chain in list(model_copy):
+        for residue in list(chain):
+
+            standard_protein = (
+                chain.id in allowed_protein_chains
+                and is_aa(residue, standard=True)
+            )
+
+            glycan = (
+                include_glycans
+                and is_glycan_residue(residue)
+            )
+
+            if not standard_protein and not glycan:
+                chain.detach_child(residue.id)
+
+        if len(list(chain.get_residues())) == 0:
+            model_copy.detach_child(chain.id)
+
+    return model_copy
+
+
 def calculate_chain_sasa(chain):
     """
-    Calculate SASA for the isolated target chain.
+    Calculate SASA for the isolated standard-amino-acid target chain.
     """
 
     isolated_chain = copy.deepcopy(chain)
+
+    for residue in list(isolated_chain):
+        if not is_aa(residue, standard=True):
+            isolated_chain.detach_child(residue.id)
 
     sr = ShrakeRupley(
         probe_radius=PROBE_RADIUS,
@@ -111,10 +201,10 @@ def calculate_chain_sasa(chain):
     results = {}
 
     for residue in get_standard_residues(isolated_chain):
-        residue_number = residue.id[1]
-        insertion_code = residue.id[2]
-
-        key = (residue_number, insertion_code)
+        key = (
+            residue.id[1],
+            residue.id[2].strip(),
+        )
 
         results[key] = {
             "residue_name": residue.resname,
@@ -124,28 +214,45 @@ def calculate_chain_sasa(chain):
     return results
 
 
-def calculate_complex_sasa(model, target_chain_id):
+def calculate_target_sasa_in_model(
+    original_model,
+    target_chain_id,
+    partner_chains,
+    include_glycans=False,
+):
     """
-    Calculate SASA of target residues in the complete
-    asymmetric-unit complex.
+    Calculate target-chain residue SASA in a filtered complex.
     """
+
+    filtered_model = build_filtered_model(
+        original_model,
+        target_chain_id,
+        partner_chains,
+        include_glycans=include_glycans,
+    )
+
+    if target_chain_id not in filtered_model:
+        raise ValueError(
+            f"Target chain {target_chain_id} missing "
+            "after model filtering."
+        )
 
     sr = ShrakeRupley(
         probe_radius=PROBE_RADIUS,
         n_points=N_POINTS,
     )
 
-    sr.compute(model, level="R")
+    sr.compute(filtered_model, level="R")
+
+    target_chain = filtered_model[target_chain_id]
 
     results = {}
 
-    target_chain = model[target_chain_id]
-
     for residue in get_standard_residues(target_chain):
-        residue_number = residue.id[1]
-        insertion_code = residue.id[2]
-
-        key = (residue_number, insertion_code)
+        key = (
+            residue.id[1],
+            residue.id[2].strip(),
+        )
 
         results[key] = {
             "residue_name": residue.resname,
@@ -187,49 +294,100 @@ def analyze_structure(config):
 
     target_chain = model[target_chain_id]
 
-    print("Calculating isolated-chain SASA...")
+    print("Identifying carbohydrate residues...")
+
+    glycan_inventory = get_glycan_inventory(model)
+
+    print(
+        f"Recognized carbohydrate residues: "
+        f"{len(glycan_inventory)}"
+    )
+
+    print("Calculating isolated receptor SASA...")
 
     isolated_sasa = calculate_chain_sasa(target_chain)
 
-    print("Calculating complex SASA...")
+    print("Calculating protein-complex SASA...")
 
-    complex_sasa = calculate_complex_sasa(
+    protein_complex_sasa = calculate_target_sasa_in_model(
         model,
         target_chain_id,
+        partner_chains,
+        include_glycans=False,
+    )
+
+    print("Calculating glycan-context SASA...")
+
+    glycan_context_sasa = calculate_target_sasa_in_model(
+        model,
+        target_chain_id,
+        partner_chains,
+        include_glycans=True,
     )
 
     residue_results = []
 
     for key, isolated_data in isolated_sasa.items():
-        complex_data = complex_sasa.get(key)
 
-        if complex_data is None:
+        protein_data = protein_complex_sasa.get(key)
+        glycan_data = glycan_context_sasa.get(key)
+
+        if protein_data is None or glycan_data is None:
             continue
 
         residue_number, insertion_code = key
 
         isolated_value = isolated_data["sasa"]
-        complex_value = complex_data["sasa"]
+        protein_value = protein_data["sasa"]
+        glycan_value = glycan_data["sasa"]
 
-        delta_sasa = isolated_value - complex_value
+        # Surface buried by the protein partner.
+        protein_delta = isolated_value - protein_value
+
+        # Surface lost in the presence of protein partners
+        # and recognized carbohydrate residues.
+        glycan_context_delta = isolated_value - glycan_value
+
+        # Additional occlusion associated with recognized glycans.
+        glycan_occlusion = protein_value - glycan_value
 
         buried_fraction = (
-            delta_sasa / isolated_value
+            protein_delta / isolated_value
             if isolated_value > 0
             else None
         )
 
         residue_results.append({
             "pdb_residue_number": residue_number,
-            "insertion_code": insertion_code.strip(),
-            "uniprot_position": residue_mapping.get(
-                residue_number
-            ),
+            "insertion_code": insertion_code,
+            "uniprot_position": residue_mapping.get(key),
             "residue_name": isolated_data["residue_name"],
-            "isolated_sasa_A2": round(isolated_value, 3),
-            "complex_sasa_A2": round(complex_value, 3),
-            "delta_sasa_A2": round(delta_sasa, 3),
-            "buried_fraction": (
+
+            "isolated_sasa_A2": round(
+                isolated_value, 3
+            ),
+
+            "protein_complex_sasa_A2": round(
+                protein_value, 3
+            ),
+
+            "protein_delta_sasa_A2": round(
+                protein_delta, 3
+            ),
+
+            "glycan_context_sasa_A2": round(
+                glycan_value, 3
+            ),
+
+            "glycan_context_delta_sasa_A2": round(
+                glycan_context_delta, 3
+            ),
+
+            "glycan_occlusion_A2": round(
+                glycan_occlusion, 3
+            ),
+
+            "protein_buried_fraction": (
                 round(buried_fraction, 4)
                 if buried_fraction is not None
                 else None
@@ -237,22 +395,23 @@ def analyze_structure(config):
         })
 
     residue_results.sort(
-        key=lambda item: item["delta_sasa_A2"],
+        key=lambda item: item["protein_delta_sasa_A2"],
         reverse=True,
     )
 
-    total_isolated_sasa = sum(
+    total_isolated = sum(
         item["isolated_sasa_A2"]
         for item in residue_results
     )
 
-    total_complex_sasa = sum(
-        item["complex_sasa_A2"]
+    total_protein_complex = sum(
+        item["protein_complex_sasa_A2"]
         for item in residue_results
     )
 
-    total_delta_sasa = (
-        total_isolated_sasa - total_complex_sasa
+    total_glycan_context = sum(
+        item["glycan_context_sasa_A2"]
+        for item in residue_results
     )
 
     return {
@@ -263,16 +422,49 @@ def analyze_structure(config):
         "method": "Biopython ShrakeRupley",
         "probe_radius_A": PROBE_RADIUS,
         "n_points": N_POINTS,
+        "calculation_scope": (
+            "Asymmetric unit; standard amino acids "
+            "and recognized carbohydrate residues"
+        ),
+
         "residue_count": len(residue_results),
+
+        "glycan_recognition": {
+            "method": "Residue-name whitelist",
+            "recognized_residue_count": len(glycan_inventory),
+            "recognized_residues": glycan_inventory,
+            "limitations": (
+                "Recognition by residue name does not prove "
+                "biological glycosylation or complete glycan "
+                "occupancy. Unrecognized carbohydrate components "
+                "may be omitted."
+            ),
+        },
+
         "total_isolated_sasa_A2": round(
-            total_isolated_sasa, 3
+            total_isolated, 3
         ),
-        "total_complex_sasa_A2": round(
-            total_complex_sasa, 3
+
+        "total_protein_complex_sasa_A2": round(
+            total_protein_complex, 3
         ),
-        "total_delta_sasa_A2": round(
-            total_delta_sasa, 3
+
+        "total_glycan_context_sasa_A2": round(
+            total_glycan_context, 3
         ),
+
+        "total_protein_delta_sasa_A2": round(
+            total_isolated - total_protein_complex, 3
+        ),
+
+        "total_glycan_context_delta_sasa_A2": round(
+            total_isolated - total_glycan_context, 3
+        ),
+
+        "total_additional_glycan_occlusion_A2": round(
+            total_protein_complex - total_glycan_context, 3
+        ),
+
         "residues": residue_results,
     }
 
@@ -308,9 +500,12 @@ def save_results(all_results):
         "uniprot_position",
         "residue_name",
         "isolated_sasa_A2",
-        "complex_sasa_A2",
-        "delta_sasa_A2",
-        "buried_fraction",
+        "protein_complex_sasa_A2",
+        "protein_delta_sasa_A2",
+        "glycan_context_sasa_A2",
+        "glycan_context_delta_sasa_A2",
+        "glycan_occlusion_A2",
+        "protein_buried_fraction",
     ]
 
     with open(
@@ -329,7 +524,6 @@ def save_results(all_results):
 
         for result in all_results:
             for residue in result["residues"]:
-
                 writer.writerow({
                     "pdb_id": result["pdb_id"],
                     "target_chain": result["target_chain"],
@@ -341,9 +535,9 @@ def save_results(all_results):
 
 
 def print_summary(result):
-    print("\n" + "=" * 60)
+    print("\n" + "=" * 65)
     print(f"SASA SUMMARY: {result['pdb_id']}")
-    print("=" * 60)
+    print("=" * 65)
 
     print(f"Target chain: {result['target_chain']}")
     print(f"Partner chains: {result['partner_chains']}")
@@ -351,38 +545,56 @@ def print_summary(result):
     print(f"Analyzed residues: {result['residue_count']}")
 
     print(
-        "Total isolated SASA: "
+        "Recognized carbohydrate residues: "
+        f"{result['glycan_recognition']['recognized_residue_count']}"
+    )
+
+    print(
+        "Isolated receptor SASA: "
         f"{result['total_isolated_sasa_A2']} Å²"
     )
 
     print(
-        "Total complex SASA: "
-        f"{result['total_complex_sasa_A2']} Å²"
+        "Protein-complex receptor SASA: "
+        f"{result['total_protein_complex_sasa_A2']} Å²"
     )
 
     print(
-        "Total target-chain ΔSASA: "
-        f"{result['total_delta_sasa_A2']} Å²"
+        "Glycan-context receptor SASA: "
+        f"{result['total_glycan_context_sasa_A2']} Å²"
+    )
+
+    print(
+        "Protein-interface ΔSASA: "
+        f"{result['total_protein_delta_sasa_A2']} Å²"
+    )
+
+    print(
+        "Additional glycan-associated occlusion: "
+        f"{result['total_additional_glycan_occlusion_A2']} Å²"
     )
 
     buried = [
         residue
         for residue in result["residues"]
-        if residue["delta_sasa_A2"] >= 10
+        if residue["protein_delta_sasa_A2"] >= 10
     ]
 
     print(
-        f"Residues with ΔSASA >= 10 Å²: {len(buried)}"
+        f"Residues with protein ΔSASA >= 10 Å²: "
+        f"{len(buried)}"
     )
 
-    print("\nTop 10 residues by ΔSASA:")
+    print("\nTop 10 residues by protein-interface ΔSASA:")
 
     for residue in result["residues"][:10]:
         print(
-            f"PDB {residue['pdb_residue_number']} | "
             f"UniProt {residue['uniprot_position']} | "
             f"{residue['residue_name']} | "
-            f"ΔSASA = {residue['delta_sasa_A2']} Å²"
+            f"Protein ΔSASA = "
+            f"{residue['protein_delta_sasa_A2']} Å² | "
+            f"Glycan occlusion = "
+            f"{residue['glycan_occlusion_A2']} Å²"
         )
 
 
@@ -392,16 +604,14 @@ def main():
     try:
         for config in PROTEIN_PAIRS:
             result = analyze_structure(config)
-
             all_results.append(result)
-
             print_summary(result)
 
         save_results(all_results)
 
     except Exception as error:
         print(f"\nERROR: {error}")
-        sys.exit(1)
+        raise
 
     print("\nSASA analysis completed successfully.")
 
